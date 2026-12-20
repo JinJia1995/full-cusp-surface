@@ -1,0 +1,24 @@
+  <figure id="cantor-figure" aria-label="A Cantor set of first singularities">
+   <div id="cantor-stage" lang="en">
+    <div class="cantor-heading">
+     <h2>A Cantor set of first singularities</h2>
+     <button type="button" id="expand-cantor" aria-label="Expand animation" title="Expand animation" aria-haspopup="dialog">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg>
+     </button>
+    </div>
+    <svg viewBox="0 0 1430 690" id="surface" role="img" aria-labelledby="ftitle fdesc">
+     <title id="ftitle">Simultaneous cusp formation on a Cantor set</title>
+     <desc id="fdesc">The sheets show amplitude levels on the slice y₂ = 0. The graph shows the time of contact there. The map tracks all transverse positions that have reached contact. The first singular set is shown in red at the fourth stage of the Cantor construction.</desc>
+     <g id="geometry" aria-hidden="true"></g>
+    </svg>
+    <div class="cantor-key"><span>First cusps</span><span>Later cusps on the slice</span><span>Reached by time <i>t</i></span></div>
+    <div class="figure-controls">
+     <button id="play-time" type="button" title="Play animation" aria-label="Play animation"><svg aria-hidden="true"><use href="#play"/></svg></button>
+     <div class="slider"><input id="time" type="range" min="0" max="23" step="0.01" value="10" aria-label="Animation time" aria-valuetext="First contact, t = T"></div>
+     <output for="time" id="time-readout" aria-live="off">t = T</output>
+     <button type="button" id="first-contact" title="Pause at the first singular time">First contact</button>
+    </div>
+    <p class="cantor-caption">The first cusps form on <i>C</i> × {0} at <i>T</i> = 1. Four steps of the Cantor construction are shown. <a href="Cantor_Cusp_Formation.mp4" download>Download MP4 (23 s)</a></p>
+   </div>
+   <dialog id="cantor-dialog" aria-label="Cusp formation on a Cantor set"></dialog>
+  </figure>

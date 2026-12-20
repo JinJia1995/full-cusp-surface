@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+@@head@@
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+@@icons@@
+<header id="top"><div class="wrap masthead"><a class="wordmark" href="./"><img width="42" height="40" alt="" src="mark.svg">激波形成</a><div class="extras">@@review@@<a href="./" hreflang="en">English</a></div></div></header>
+<main class="wrap zh">
+ <h1><span>一般一阶双曲系统的</span><span>激波形成与完整 cusp 曲面</span></h1>
+ <p class="paper-title" lang="en">@@title@@</p><p>Jin Jia · 湖南大学　 Tao Luo · 香港城市大学</p>
+ <div class="actions"><a class="btn primary" href="./#theorem">主定理与图示</a><a class="btn" href="paper.pdf" download="@@file@@">下载英文 PDF</a><a class="btn" href="./#citation">引用论文</a></div>
+ <h2>首次奇异之后，哪些点还会形成尖点？</h2>
+ <p>对于本文考虑的三维平面简单波，最强压缩在每一条纵向直线上同时发生。加入小的三维扰动以后，有些纵向直线上已经出现奇异性时，另一些直线上的解可能仍保持经典正则性。固定一个横向位置，我们要知道这条直线上的解能保持经典正则性到什么时候，以及在什么位置出现奇异性。</p>
+ <p>本文考虑可对称化的一阶拟线性双曲系统。所研究的特征族对应一个单特征值，满足真正非线性条件，也可以是中间族。在平面对称背景附近，若平面简单波的初始特征速度沿纵向的导数具有唯一的非退化负最小值，且扰动满足定理 1.1 中的周期性、紧支集和 Sobolev 小量条件，则这次压缩在每条纵向直线上形成一个尖点。所有这些点组成一张二维曲面，位于同一组初值确定的最大经典发展的边界上。这里比较的是定义在时间下图上的经典发展。对于这样的发展，每个点沿竖直线向下都能回到初始面，而且每条向过去延伸的极大因果曲线都能到达初始面。</p>
+ <p>把形成时间看成横向位置的函数。它的最小值就是首次奇异时间。所有取到这个最小值的横向位置都同时形成尖点，而完整曲面还包括其余位置较晚形成的尖点。在每个尖点处，状态的纵向迹都有双侧立方根渐近展开。</p>
+ <p class="subjects"><b>关键词</b>　@@topics@@</p>
+ <h2>振幅坐标与微分对称化</h2>
+ <p>沿特征面求导时，需要估计特征面的最高阶导数。直接对几何量的传输方程求导，又会要求对状态多估计一阶导数。本文以状态的一个线性泛函作为振幅，先记录各振幅等值面的位置，再对状态和等值面方程求导。利用混合偏导数可以交换这一事实，把两组微分量放入同一个对称系统中估计。</p>
+ <p>为了到达较晚形成的尖点，本文改变时间切片，使指定的横向位置在相应的切片上首先发生奇异性，再证明不同切片给出的解在重叠区域相容。</p>
+ <h2>物理应用</h2>
+ <ul>
+  <li><a href="paper.pdf#page=234">可压缩 Euler 方程</a>中的声波，压强形成尖点。</li>
+  <li><a href="paper.pdf#page=239">理想磁流体力学（MHD）</a>中的慢磁声波，气体压强形成尖点。</li>
+  <li><a href="paper.pdf#page=242">Kerr 介质中的非线性 Maxwell 方程</a>，较慢偏振模的电位移分量形成尖点。</li>
+  <li><a href="paper.pdf#page=246">可压缩 neo-Hookean 弹性体</a>中的压缩波，体积比形成尖点。</li>
+ </ul>
+ <p><a href="./#cantor-figure">康托集动画</a>　<a href="./#abstract">英文摘要</a>　<a href="./#method">证明思路</a>　<a href="./#citation">BibTeX 与引用下载</a>　<a href="./#resources">GitHub 与 Lean 4 形式化</a></p>
+ @@access@@
+</main>
+</body></html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+@@head@@
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="preload" href="fonts/Lora_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/DMSans_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="figure.js"></script>
+<script defer src="paper.js"></script>
+<script defer src="page.js"></script>
+</head>
+<body>
+@@icons@@
+<a href="#main" class="skip">Skip to paper</a>
+<header id="top"><div class="wrap masthead">
+<a href="#top" class="wordmark"><img width="42" height="40" alt="" src="mark.svg">Shock Formation</a>
+<nav aria-label="On this page"><a href="#abstract">Abstract</a><a href="#theorem">Theorem</a><a href="#method">Method</a><a href="#applications">Applications</a><a href="#citation">Citation</a></nav>
+<div class="extras">@@review@@<a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></div>
+</div></header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="title">
+ <div class="front">
+  <div class="eyebrow"><span>Preprint</span><b></b><span>First-order hyperbolic systems</span></div>
+  <h1 id="title">Formation of the <em>Full Cusp Surface</em> for a Simple, <span class="family">Genuinely Nonlinear</span> Characteristic Family near Plane Symmetry</h1>
+  <div class="authors">
+    <div><a href="mailto:jiajin2023@hnu.edu.cn" class="citation_author">Jin Jia</a><small>Hunan University</small></div>
+    <div><a href="mailto:taoluo@cityu.edu.hk" class="citation_author">Tao Luo</a><small>City University of Hong Kong</small></div>
+  </div>
+  <div class="actions">
+   <a class="btn primary" href="paper.pdf" data-page="1"><svg aria-hidden="true"><use href="#book"/></svg>Read paper</a>
+   <a class="btn" aria-label="Download PDF" href="paper.pdf" download="@@file@@"><svg aria-hidden="true"><use href="#download"/></svg><span><span class="download-word">Download </span>PDF</span></a>
+   <a href="#citation" class="citebtn"><svg aria-hidden="true"><use href="#cite"/></svg>Cite</a>
+   <a class="citebtn" href="#resources">GitHub &amp; Lean</a>
+  </div>
+ </div>
+@@figure@@
+</section>
+<div class="paperbody">
+ <div class="wrap reading">
+  <aside><nav class="guide" aria-label="Jump to a page in the paper"><h2>In the paper <span>Page</span></h2>@@guide@@</nav></aside>
+  <article class="copytext">
+   <section id="abstract">
+    <h2>Abstract</h2>
+    @@abstract@@
+    <p class="subjects"><b>Keywords</b> &nbsp; @@topics@@</p>
+    <p class="subjects classification"><b>MSC 2020</b> <span>35L67</span> &nbsp; Shocks and singularities for hyperbolic equations</p>
+   </section>
+   <section id="theorem">
+    <h2>The full cusp surface</h2>
+    <p class="topicline">Shock formation in general first-order hyperbolic systems</p>
+    <p>When and where does a compressive wave first lose regularity? In three dimensions, cusp formation can occur at different times on different longitudinal lines. If the solution is still regular on one of these lines at the first singular time, when and where will the same compression produce a cusp there?</p>
+    <p>For a simple, genuinely nonlinear family of a symmetrizable system near a plane simple wave, Theorem 1.1 answers both questions. The contact time is a function of the transverse position. Every minimizer gives a first singular point. The full graph of contacts lies on the boundary of the same maximal classical development.</p>
+    <div class="contact-figure" role="group" aria-label="Illustrations of first contact">
+     <div class="patterns" aria-label="Select the set of earliest positions" role="group"><button type="button" aria-pressed="false" data-mode="points">Two points</button><button type="button" aria-pressed="false" data-mode="lines">Two curves</button><button type="button" aria-pressed="true" data-mode="cantor">Cantor set</button><button type="button" aria-pressed="false" data-mode="plane">Plane wave</button></div>
+     <svg id="map" viewBox="0 0 620 320" role="img" aria-labelledby="map-desc"></svg>
+     <p class="map-legend"><span>Contact surface</span><span>Earliest contacts</span></p>
+     <p id="map-desc" aria-live="polite">The earliest positions form a Cantor set on the line y₂ = 0.</p>
+     <p class="map-note">Schematic contact times over one transverse period, with the longitudinal coordinate suppressed. The theorem identifies the first singular points from the minima of the contact time. It does not prescribe those minima.</p>
+     <details class="cantor-model">
+      <summary>How the Cantor set arises in the animation</summary>
+      <p>On the circle of period 2π, start with the interval [π/4, 7π/4]. At each step remove the open middle third of every remaining interval. The points that survive every step form a Cantor set <i>C</i>. The animation shows the first four steps, leaving sixteen short intervals in red.</p>
+      <p>Take a smooth nonnegative periodic function <i>h</i> that vanishes exactly on <i>C</i>. One can place a positive smooth bump, flat at both ends, in each complementary interval and let the heights decay faster than every power of the interval length. Set the contact time to</p>
+      <p class="cantor-eq">τ(<i>y</i>₁, <i>y</i>₂) = 1 + <i>h</i>(<i>y</i>₁) + 0.18 sin²(<i>y</i>₂/2).</p>
+      <p>The two added terms vanish simultaneously precisely on <i>C</i> × {0}. There the first cusps form together at <i>T</i> = 1. The shaded region consists of the positions with τ ≤ <i>t</i>.</p>
+      <p>For each transverse position, draw the levels of the amplitude <i>a</i> up to time τ using the cubic relation</p>
+      <p class="cantor-eq"><i>x</i> = −0.31<i>t</i> + (1 − <i>t</i>/τ)<i>a</i> + 0.14<i>a</i>³.</p>
+      <p>The spacing ∂<i>x</i>/∂<i>a</i> = 1 − <i>t</i>/τ + 0.42<i>a</i>² first vanishes at <i>t</i> = τ and <i>a</i> = 0. The animation starts from a contact-time graph. Constructing initial data for a particular physical system that realize this graph is a separate inverse problem.</p>
+     </details>
+    </div>
+    <a href="paper.pdf#page=23" data-page="23" class="inline"><svg aria-hidden="true"><use href="#book"/></svg>Read Theorem 1.1 <span>pp. 23–25</span></a>
+   </section>
+   <section id="method">
+    <h2>How the proof was found</h2>
+    @@method@@
+    <h3>Geometric blowup and the choice of label</h3>
+    <p>In Alinhac’s description the state stays regular on a graph of characteristic hypersurfaces even when the map to physical space loses rank. Near a cusp one can relabel that graph by the amplitude. The coefficient of the cube root is unchanged. In this proof the amplitude is fixed before estimating the graph, and the surfaces of constant amplitude need not be characteristic.</p>
+    <p>The correction for a moving graph also occurs in Alinhac’s linearized blowup system. Here the physical derivative in the correction itself diverges. Differentiating first allows the state, slopes and spacing to enter a single symmetric energy. Its weights use the principle of Christodoulou’s descent scheme to recover uniform bounds at lower orders.</p>
+    <div class="refrow"><a href="paper.pdf#page=5" data-page="5">Alinhac and geometric blowup</a><a href="paper.pdf#page=31" data-page="31" data-section="variation">The moving graph</a><a href="paper.pdf#page=33" data-page="33">Energy estimates</a></div>
+   </section>
+  </article>
+ </div>
+</div>
+<section class="wrap wide" id="applications">
+ <h2>Physical applications</h2>
+ <p>For each system a relatively open set of compatible data is exhibited. The indicated quantity develops a cusp at every point of the surface.</p>
+ <table><thead><tr><th scope="col">System</th><th scope="col">Wave</th><th scope="col">Quantity with a cusp</th><th scope="col">Corollary</th></tr></thead><tbody>@@apps@@</tbody></table>
+</section>
+<section class="research" id="resources"><div class="wrap research-layout">
+ <div><h2>Paper and proof</h2><p>The Lean 4 proof covers all four parts of Theorem 1.1. The four physical applications are proved in Appendix A.</p></div>
+ <div class="links">
+  <a href="paper.pdf#page=254" data-page="254"><span>References in the paper</span><small>43 references · pp. 254–255</small></a>
+  <a href="https://arxiv.org/abs/2610.18177" rel="noreferrer"><span>Centered rarefaction waves with vacuum</span><small>arXiv:2610.18177</small></a>
+  <a href="@@repo@@"><span>Full cusp surface repository</span><small>GitHub</small></a>
+  <a href="@@summary@@"><span>Summary of the main ideas</span><small>GitHub</small></a>
+  <a href="@@repo@@/blob/main/FORMALIZATION.md"><span>Correspondence between Theorem 1.1 and Lean 4</span><small>Proof guide</small></a>
+  <a href="@@repo@@/blob/main/lean/full_cusp/modules/FullCuspPaperMain.lean#L86"><span>Theorem 1.1 in Lean 4</span><small>Source</small></a>
+  <a href="@@repo@@#verification"><span>How to check the proof</span><small>Verification</small></a>
+  <a href="@@repo@@/blob/main/paper/README.md"><span>Manuscript versions and proof sources</span><small>Archive</small></a>
+  @@access@@
+ </div>
+</div></section>
+<section id="citation"><div class="wrap">
+ <h2>Cite this paper</h2>
+ <div class="cite-content">
+  <div class="cite-meta">
+   <p data-citation-url="@@citeurl@@"><span>Jin Jia and Tao Luo.</span> <cite>@@title@@.</cite> @@citation@@, @@year@@.</p>
+   <p class="details">MSC 35L67 &nbsp;·&nbsp; 255 pages &nbsp;·&nbsp; <a href="@@permalink@@">Version @@short@@</a></p>
+   <div class="actions"><button type="button" class="btn" id="copybib"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy BibTeX</span></button>
+   <a class="bib" download href="Jia-Luo-2026.bib">Download .bib</a></div>
+   <div class="morecite"><button type="button" id="copyplain">Copy citation</button><a href="Jia-Luo-2026.ris" download>RIS</a><a href="CITATION.cff" download>CFF</a></div>
+  </div>
+  <pre><code id="bib">@@bib@@</code></pre>
+ </div>
+</div></section>
+</main>
+<footer class="wrap"><div><strong>Jin Jia</strong><span>School of Mathematics, Hunan University</span><a href="mailto:jiajin2023@hnu.edu.cn">jiajin2023@hnu.edu.cn</a></div>
+<div><strong>Tao Luo</strong><span>Department of Mathematics, City University of Hong Kong</span><a href="mailto:taoluo@cityu.edu.hk">taoluo@cityu.edu.hk</a></div><a href="#top">Back to top</a></footer>
+@@dialog@@
+</body></html>
