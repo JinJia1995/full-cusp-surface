@@ -1,0 +1,56 @@
+import TerminalNative3
+
+namespace Cusp.Branch
+open Set Filter Cartesian SimpleWave Strip StripNorm MeasureTheory
+open scoped ContDiff Topology
+
+variable {E : Type} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] {A : E → E →L[ℝ] E} {D : Fin 2 → E → E →L[ℝ] E}
+  {B : E → LocalEnergy.Form E} {Ω : Set E} {f : ℝ → E} {w : ℝ → ℝ} {x₀ : ℝ}
+
+local notation "n" => (2 : ℕ)
+
+set_option maxHeartbeats 6800000 in
+theorem Symmetric.native3_atlas_preserves_original_statement (sys : Symmetric A D B Ω) (prof : Profile A f w x₀ Ω) :
+    ∃ (R : ℝ) (hr : 0 < R), ∀ (period : Fin n → ℝ) (hp : ∀ i, 0 < period i),
+    ∃ σ : ℝ, 0 < σ ∧ σ < Plane.T w x₀ ∧ ∀ τ : ℝ, 0 < τ → τ ≤ σ →
+    let T₀ := Plane.T w x₀
+    let s := T₀-τ
+    ∃ N₀ : ℕ, ∀ N ≥ N₀, ∀ P D₀ : ℝ,
+    ∃ H : Set E, IsCompact H ∧ H ⊆ Ω ∧ ∃ η C ε m M J₀ Lp : ℝ,
+    0 < η ∧ 0 < C ∧ 0 < ε ∧ 0 < m ∧ 0 < M ∧ 0 < J₀ ∧ 0 < Lp ∧
+    ∀ Z : List (Fin (n+1)) → Point n → E, WeakPerturbation N period P D₀ Z →
+    let size := Real.sqrt (∑ α ∈ words (Fin (n+1)) (N+1),
+      ∫ x in supportCell period P D₀, ‖Z α x‖^2)
+    size ≤ η →
+    ∃ (T : ℝ) (U : Space n → E),
+      T ∈ Ico (s+τ/2) (T₀+τ) ∧ |T-T₀| ≤ C*size ∧
+      (∀ i, Function.Periodic U (period i • e (some i.succ))) ∧
+      (∀ᵐ z ∂volume, U (spatial n z) = f (z 0) + Z [] z) ∧
+      (∀ x, time n x = 0 → D₀ ≤ |Cartesian.longitudinal n x-P| →
+        U x = f (Cartesian.longitudinal n x)) ∧
+      (∀ x, time n x ∈ Ico 0 T → U x ∈ H) ∧
+      (∀ x, time n x ∈ Ico 0 T → ContinuousWithinAt U {y | 0 ≤ time n y} x) ∧
+      (∀ x, time n x ∈ Ioo 0 T → ContDiffAt ℝ 1 U x ∧ equation A D U x) ∧
+      ContDiffOn ℝ 1 U {x | time n x ∈ Ico 0 T} ∧ RightRegular A D T U ∧
+      ClassicalLifespan period A D Ω T U ∧ TerminalCusp hr period hp U s T ε m M J₀ Lp ∧
+      StrongApproximation hr period hp A D f N P D₀ T U := by
+  obtain ⟨R,hr,run⟩ := sys.strong_order_native3_terminal_atlas prof
+  refine ⟨R,hr,?_⟩
+  intro period hp
+  obtain ⟨σ,hσ,hT,hs⟩ := run period hp
+  refine ⟨σ,hσ,hT,?_⟩
+  intro τ hτ small T₀ s
+  obtain ⟨N₀,h⟩ := hs τ hτ small
+  refine ⟨N₀,?_⟩
+  intro N hN P D₀
+  obtain ⟨H,hc,safe,η,C,ε,m,M,J₀,Lp,hη,hC,hε,hm,hM,hJ,hL,solve⟩ := h N hN P D₀
+  refine ⟨H,hc,safe,η,C,ε,m,M,J₀,Lp,hη,hC,hε,hm,hM,hJ,hL,?_⟩
+  intro Z data size bound
+  obtain ⟨T,U,life,err,per,trace,out,states,cont,eqn,reg,right,largest,path,approx,atlas⟩ :=
+    solve Z data bound
+  exact ⟨T,U,life,err,per,trace,out,states,cont,eqn,reg,right,largest,path,approx⟩
+
+end Cusp.Branch
+
+#print axioms Cusp.Branch.Symmetric.native3_atlas_preserves_original_statement

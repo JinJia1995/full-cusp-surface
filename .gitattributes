@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ris -text
+*.pdf binary
+*.png binary
+*.mp4 binary
+*.ttf binary
+website/assets/fonts/dm-sans-license.txt -text

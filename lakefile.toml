@@ -1,0 +1,2206 @@
+name = "cuspformation"
+version = "0.27.0"
+defaultTargets = ["CuspFormation"]
+srcDir = "lean/base"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "Cusp"
+
+[[lean_lib]]
+name = "Energy"
+
+[[lean_lib]]
+name = "Spatial"
+
+[[lean_lib]]
+name = "Orders"
+
+[[lean_lib]]
+name = "Absorption"
+
+[[lean_lib]]
+name = "Balances"
+
+[[lean_lib]]
+name = "Uniform"
+
+[[lean_lib]]
+name = "Multiplier"
+
+[[lean_lib]]
+name = "Chart"
+
+[[lean_lib]]
+name = "Column"
+
+[[lean_lib]]
+name = "Commutator"
+
+[[lean_lib]]
+name = "LocalEnergy"
+
+[[lean_lib]]
+name = "Strip"
+
+[[lean_lib]]
+name = "Mixed"
+
+[[lean_lib]]
+name = "CuspFormation"
+
+[[lean_lib]]
+name = "Cell"
+
+[[lean_lib]]
+name = "Sources"
+
+[[lean_lib]]
+name = "Symmetric"
+
+[[lean_lib]]
+name = "Corrected"
+
+[[lean_lib]]
+name = "Geometric"
+
+[[lean_lib]]
+name = "Inverse"
+
+[[lean_lib]]
+name = "Coercive"
+
+[[lean_lib]]
+name = "SquareRoot"
+
+[[lean_lib]]
+name = "Exchange"
+
+[[lean_lib]]
+name = "Coupling"
+
+[[lean_lib]]
+name = "Dissipation"
+
+[[lean_lib]]
+name = "Continuation"
+
+[[lean_lib]]
+name = "LowTest"
+
+[[lean_lib]]
+name = "ColumnFlux"
+
+[[lean_lib]]
+name = "GeoBounds"
+
+[[lean_lib]]
+name = "Equivalence"
+
+[[lean_lib]]
+name = "TopTest"
+
+[[lean_lib]]
+name = "Regular"
+
+[[lean_lib]]
+name = "Normal"
+
+[[lean_lib]]
+name = "FaadiBruno"
+
+[[lean_lib]]
+name = "Product"
+
+[[lean_lib]]
+name = "Linear"
+
+[[lean_lib]]
+name = "Singleton"
+
+[[lean_lib]]
+name = "Difference"
+
+[[lean_lib]]
+name = "Indexing"
+
+[[lean_lib]]
+name = "Selection"
+
+[[lean_lib]]
+name = "Errors"
+
+[[lean_lib]]
+name = "Assemble"
+
+[[lean_lib]]
+name = "Embedding"
+
+[[lean_lib]]
+name = "Columns"
+
+[[lean_lib]]
+name = "RowBound"
+
+[[lean_lib]]
+name = "Attachment"
+
+[[lean_lib]]
+name = "Application"
+
+[[lean_lib]]
+name = "Rough"
+
+[[lean_lib]]
+name = "Words"
+
+[[lean_lib]]
+name = "Short"
+
+[[lean_lib]]
+name = "FineRow"
+
+[[lean_lib]]
+name = "Principal"
+
+[[lean_lib]]
+name = "Sharp"
+
+[[lean_lib]]
+name = "Hit"
+
+[[lean_lib]]
+name = "FirstHit"
+
+[[lean_lib]]
+name = "Fine"
+
+[[lean_lib]]
+name = "Restriction"
+
+[[lean_lib]]
+name = "Pairing"
+
+[[lean_lib]]
+name = "GraphRows"
+
+[[lean_lib]]
+name = "NormalTerm"
+
+[[lean_lib]]
+name = "NormalRow"
+
+[[lean_lib]]
+name = "NormalEstimate"
+
+[[lean_lib]]
+name = "Lift"
+
+[[lean_lib]]
+name = "SmoothSolve"
+
+[[lean_lib]]
+name = "Frame"
+
+[[lean_lib]]
+name = "SmoothRows"
+
+[[lean_lib]]
+name = "Step"
+
+[[lean_lib]]
+name = "Extension"
+
+[[lean_lib]]
+name = "Localize"
+
+[[lean_lib]]
+name = "BasisRows"
+
+[[lean_lib]]
+name = "Bundle"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Derivatives"
+
+[[lean_lib]]
+name = "Jets"
+
+[[lean_lib]]
+name = "Germ"
+
+[[lean_lib]]
+name = "LocalRows"
+
+[[lean_lib]]
+name = "Coefficients"
+
+[[lean_lib]]
+name = "SymbolJets"
+
+[[lean_lib]]
+name = "Compatible"
+
+[[lean_lib]]
+name = "OpenGap"
+
+[[lean_lib]]
+name = "CompactGap"
+
+[[lean_lib]]
+name = "VBalance"
+
+[[lean_lib]]
+name = "LabelG"
+
+[[lean_lib]]
+name = "Transport"
+
+[[lean_lib]]
+name = "Solved"
+
+[[lean_lib]]
+name = "Speeds"
+
+[[lean_lib]]
+name = "Polarization"
+
+[[lean_lib]]
+name = "VectorRecovery"
+
+[[lean_lib]]
+name = "NormalBound"
+
+[[lean_lib]]
+name = "UniformNormal"
+
+[[lean_lib]]
+name = "Pullback"
+
+[[lean_lib]]
+name = "Physical"
+
+[[lean_lib]]
+name = "SmallShift"
+
+[[lean_lib]]
+name = "GraphBound"
+
+[[lean_lib]]
+name = "ChartData"
+
+[[lean_lib]]
+name = "PhysicalBound"
+
+[[lean_lib]]
+name = "PlaneState"
+
+[[lean_lib]]
+name = "ZLoss"
+
+[[lean_lib]]
+name = "SpatialHits"
+
+[[lean_lib]]
+name = "LowPoint"
+
+[[lean_lib]]
+name = "TimePoint"
+
+[[lean_lib]]
+name = "GeometryCost"
+
+[[lean_lib]]
+name = "ValueRate"
+
+[[lean_lib]]
+name = "StripNorm"
+
+[[lean_lib]]
+name = "SliceData"
+
+[[lean_lib]]
+name = "FullBound"
+
+[[lean_lib]]
+name = "SlicePath"
+
+[[lean_lib]]
+name = "ValuePair"
+
+[[lean_lib]]
+name = "ColumnCompare"
+
+[[lean_lib]]
+name = "DirectBounds"
+
+[[lean_lib]]
+name = "GraphPoint"
+
+[[lean_lib]]
+name = "ColumnIntegral"
+
+[[lean_lib]]
+name = "ColumnLabel"
+
+[[lean_lib]]
+name = "StripClosure"
+
+[[lean_lib]]
+name = "ZBounds"
+
+[[lean_lib]]
+name = "CostSum"
+
+[[lean_lib]]
+name = "CompactColumns"
+
+[[lean_lib]]
+name = "ColumnBridge"
+
+[[lean_lib]]
+name = "Envelope"
+
+[[lean_lib]]
+name = "FContinuity"
+
+[[lean_lib]]
+name = "GeometricSquares"
+
+[[lean_lib]]
+name = "TestedSquares"
+
+[[lean_lib]]
+name = "CutoffCompare"
+
+[[lean_lib]]
+name = "StripTime"
+
+[[lean_lib]]
+name = "PhysicalCutoff"
+
+[[lean_lib]]
+name = "Collar"
+
+[[lean_lib]]
+name = "CompactRi"
+
+[[lean_lib]]
+name = "SplitOrders"
+
+[[lean_lib]]
+name = "TestedChart"
+
+[[lean_lib]]
+name = "ClosedSlice"
+
+[[lean_lib]]
+name = "TraceLimit"
+
+[[lean_lib]]
+name = "EntryCollar"
+
+[[lean_lib]]
+name = "StripStart"
+
+[[lean_lib]]
+name = "SpacingLimit"
+
+[[lean_lib]]
+name = "PrefixSlice"
+
+[[lean_lib]]
+name = "NormalRate"
+
+[[lean_lib]]
+name = "SlabDensity"
+
+[[lean_lib]]
+name = "ChartSmooth"
+
+[[lean_lib]]
+name = "LineCurves"
+
+[[lean_lib]]
+name = "LowZFlux"
+
+[[lean_lib]]
+name = "TransportFlux"
+
+[[lean_lib]]
+name = "GeoFlux"
+
+[[lean_lib]]
+name = "PhysicalDensity"
+
+[[lean_lib]]
+name = "JointEnergy"
+
+[[lean_lib]]
+name = "GraphSegment"
+
+[[lean_lib]]
+name = "TopMatch"
+
+[[lean_lib]]
+name = "LowMatch"
+
+[[lean_lib]]
+name = "UniformTest"
+
+[[lean_lib]]
+name = "OrderBalance"
+
+[[lean_lib]]
+name = "ActualRows"
+
+[[lean_lib]]
+name = "TopBalance"
+
+[[lean_lib]]
+name = "MixedChart"
+
+[[lean_lib]]
+name = "PolarIdentity"
+
+[[lean_lib]]
+name = "CentralMass"
+
+[[lean_lib]]
+name = "GraphFrames"
+
+[[lean_lib]]
+name = "LowCurves"
+
+[[lean_lib]]
+name = "ChartParts"
+
+[[lean_lib]]
+name = "CentralSplit"
+
+[[lean_lib]]
+name = "LowBalance"
+
+[[lean_lib]]
+name = "JointRates"
+
+[[lean_lib]]
+name = "EnergyClosure"
+
+[[lean_lib]]
+name = "GraphCompression"
+
+[[lean_lib]]
+name = "PhysicalPoints"
+
+[[lean_lib]]
+name = "MetricLift"
+
+[[lean_lib]]
+name = "CoefficientLines"
+
+[[lean_lib]]
+name = "MultiplierJet"
+
+[[lean_lib]]
+name = "PhysicalRates"
+
+[[lean_lib]]
+name = "FrozenRows"
+
+[[lean_lib]]
+name = "FrozenSmooth"
+
+[[lean_lib]]
+name = "FrozenGraph"
+
+[[lean_lib]]
+name = "FrozenCompat"
+
+[[lean_lib]]
+name = "FrozenIdentity"
+
+[[lean_lib]]
+name = "LocalState"
+
+[[lean_lib]]
+name = "BracketBound"
+
+[[lean_lib]]
+name = "LocalOperator"
+
+[[lean_lib]]
+name = "FrozenCost"
+
+[[lean_lib]]
+name = "FirstRange"
+
+[[lean_lib]]
+name = "HighSquare"
+
+[[lean_lib]]
+name = "DefectBound"
+
+[[lean_lib]]
+name = "GraphFirstSize"
+
+[[lean_lib]]
+name = "HighUniform"
+
+[[lean_lib]]
+name = "PolarPair"
+
+[[lean_lib]]
+name = "MultiplierError"
+
+[[lean_lib]]
+name = "PolarMask"
+
+[[lean_lib]]
+name = "PolarSum"
+
+[[lean_lib]]
+name = "DriftBound"
+
+[[lean_lib]]
+name = "LowCost"
+
+[[lean_lib]]
+name = "LowResidual"
+
+[[lean_lib]]
+name = "CentralIntegrable"
+
+[[lean_lib]]
+name = "LowMass"
+
+[[lean_lib]]
+name = "LowSources"
+
+[[lean_lib]]
+name = "PhysicalLow"
+
+[[lean_lib]]
+name = "PhysicalSources"
+
+[[lean_lib]]
+name = "UniformClosure"
+
+[[lean_lib]]
+name = "JetPair"
+
+[[lean_lib]]
+name = "RowSquares"
+
+[[lean_lib]]
+name = "TimePair"
+
+[[lean_lib]]
+name = "TimeExchange"
+
+[[lean_lib]]
+name = "YMoment"
+
+[[lean_lib]]
+name = "TopMass"
+
+[[lean_lib]]
+name = "YMomentAux"
+
+[[lean_lib]]
+name = "RawOperator"
+
+[[lean_lib]]
+name = "RawEntries"
+
+[[lean_lib]]
+name = "RawTime"
+
+[[lean_lib]]
+name = "RawDiff"
+
+[[lean_lib]]
+name = "RawSource"
+
+[[lean_lib]]
+name = "RawMeasure"
+
+[[lean_lib]]
+name = "PairDensity"
+
+[[lean_lib]]
+name = "MomentCost"
+
+[[lean_lib]]
+name = "MomentIntegral"
+
+[[lean_lib]]
+name = "OnGraphMoment"
+
+[[lean_lib]]
+name = "FluxBudget"
+
+[[lean_lib]]
+name = "UniformValue"
+
+[[lean_lib]]
+name = "PairClosure"
+
+[[lean_lib]]
+name = "RawGerm"
+
+[[lean_lib]]
+name = "RawIdentity"
+
+[[lean_lib]]
+name = "FineSlice"
+
+[[lean_lib]]
+name = "FineFamily"
+
+[[lean_lib]]
+name = "RawHits"
+
+[[lean_lib]]
+name = "RawSpatial"
+
+[[lean_lib]]
+name = "RawFirst"
+
+[[lean_lib]]
+name = "ProjectedFine"
+
+[[lean_lib]]
+name = "ReferenceCompact"
+
+[[lean_lib]]
+name = "RoughWave"
+
+[[lean_lib]]
+name = "RoughGerm"
+
+[[lean_lib]]
+name = "RoughOperator"
+
+[[lean_lib]]
+name = "RoughSource"
+
+[[lean_lib]]
+name = "RoughSlice"
+
+[[lean_lib]]
+name = "RoughMeasure"
+
+[[lean_lib]]
+name = "GraphBudget"
+
+[[lean_lib]]
+name = "UniformRows"
+
+[[lean_lib]]
+name = "GraphClosure"
+
+[[lean_lib]]
+name = "SpacingSlope"
+
+[[lean_lib]]
+name = "SpacingLines"
+
+[[lean_lib]]
+name = "UniformFine"
+
+[[lean_lib]]
+name = "FluxContinuous"
+
+[[lean_lib]]
+name = "GeoContinuous"
+
+[[lean_lib]]
+name = "RemainingContinuous"
+
+[[lean_lib]]
+name = "PackContinuous"
+
+[[lean_lib]]
+name = "IntegralBudget"
+
+[[lean_lib]]
+name = "UniformPair"
+
+[[lean_lib]]
+name = "RemainingColumns"
+
+[[lean_lib]]
+name = "ChartRemainder"
+
+[[lean_lib]]
+name = "LabelRow"
+
+[[lean_lib]]
+name = "LabelSource"
+
+[[lean_lib]]
+name = "RawSquare"
+
+[[lean_lib]]
+name = "AllMeasure"
+
+[[lean_lib]]
+name = "AllRows"
+
+[[lean_lib]]
+name = "GeoSourceBound"
+
+[[lean_lib]]
+name = "GeoRange"
+
+[[lean_lib]]
+name = "GeoGraphBound"
+
+[[lean_lib]]
+name = "GeoFormCost"
+
+[[lean_lib]]
+name = "GeoChart"
+
+[[lean_lib]]
+name = "GeoDivergence"
+
+[[lean_lib]]
+name = "ValueSquare"
+
+[[lean_lib]]
+name = "GraphMass"
+
+[[lean_lib]]
+name = "LabelReference"
+
+[[lean_lib]]
+name = "LabelSlice"
+
+[[lean_lib]]
+name = "NormRate"
+
+[[lean_lib]]
+name = "VolumePoint"
+
+[[lean_lib]]
+name = "VolumeRate"
+
+[[lean_lib]]
+name = "VolumeUniform"
+
+[[lean_lib]]
+name = "CollarFlux"
+
+[[lean_lib]]
+name = "VolumeSum"
+
+[[lean_lib]]
+name = "OtherRows"
+
+[[lean_lib]]
+name = "LowVolume"
+
+[[lean_lib]]
+name = "CollarIntegral"
+
+[[lean_lib]]
+name = "StateClosure"
+
+[[lean_lib]]
+name = "VolumeIntegral"
+
+[[lean_lib]]
+name = "StripIntegration"
+
+[[lean_lib]]
+name = "UpperIntegral"
+
+[[lean_lib]]
+name = "ReducedSources"
+
+[[lean_lib]]
+name = "PeriodicData"
+
+[[lean_lib]]
+name = "CellIntegration"
+
+[[lean_lib]]
+name = "CellSegments"
+
+[[lean_lib]]
+name = "LowSpatial"
+
+[[lean_lib]]
+name = "LowSpatialSmooth"
+
+[[lean_lib]]
+name = "LowSpatialLine"
+
+[[lean_lib]]
+name = "LowCollar"
+
+[[lean_lib]]
+name = "LowBoundary"
+
+[[lean_lib]]
+name = "LowDivergence"
+
+[[lean_lib]]
+name = "LowSpatialSum"
+
+[[lean_lib]]
+name = "LocalLower"
+
+[[lean_lib]]
+name = "LocalClosure"
+
+[[lean_lib]]
+name = "BoxSetup"
+
+[[lean_lib]]
+name = "BoxClosure"
+
+[[lean_lib]]
+name = "LowerRows"
+
+[[lean_lib]]
+name = "LowerCancel"
+
+[[lean_lib]]
+name = "LowerNorm"
+
+[[lean_lib]]
+name = "LowerProduct"
+
+[[lean_lib]]
+name = "LowerRange"
+
+[[lean_lib]]
+name = "LowerWord"
+
+[[lean_lib]]
+name = "LowerSum"
+
+[[lean_lib]]
+name = "LowerPair"
+
+[[lean_lib]]
+name = "LowerShift"
+
+[[lean_lib]]
+name = "LowerPoint"
+
+[[lean_lib]]
+name = "LowerIntegral"
+
+[[lean_lib]]
+name = "LowerUniform"
+
+[[lean_lib]]
+name = "LowerClosure"
+
+[[lean_lib]]
+name = "PairCore"
+
+[[lean_lib]]
+name = "PairCenter"
+
+[[lean_lib]]
+name = "PairOuter"
+
+[[lean_lib]]
+name = "PairField"
+
+[[lean_lib]]
+name = "PairState"
+
+[[lean_lib]]
+name = "PairLift"
+
+[[lean_lib]]
+name = "CoreRecovery"
+
+[[lean_lib]]
+name = "WeightTest"
+
+[[lean_lib]]
+name = "WeightCut"
+
+[[lean_lib]]
+name = "Probe"
+
+[[lean_lib]]
+name = "ProbeData"
+
+[[lean_lib]]
+name = "ProbeHit"
+
+[[lean_lib]]
+name = "CoreProduct"
+
+[[lean_lib]]
+name = "CoreSource"
+
+[[lean_lib]]
+name = "CoreLocal"
+
+[[lean_lib]]
+name = "CoreMass"
+
+[[lean_lib]]
+name = "CoreVector"
+
+[[lean_lib]]
+name = "ProbeMeasure"
+
+[[lean_lib]]
+name = "ProbeRows"
+
+[[lean_lib]]
+name = "ProbeControl"
+
+[[lean_lib]]
+name = "ProbeCenter"
+
+[[lean_lib]]
+name = "CoreWindow"
+
+[[lean_lib]]
+name = "CoreBox"
+
+[[lean_lib]]
+name = "LabelProfile"
+
+[[lean_lib]]
+name = "LabelFunction"
+
+[[lean_lib]]
+name = "LabelSetup"
+
+[[lean_lib]]
+name = "DriftRange"
+
+[[lean_lib]]
+name = "DriftWindow"
+
+[[lean_lib]]
+name = "MatrixRange"
+
+[[lean_lib]]
+name = "MatrixWindow"
+
+[[lean_lib]]
+name = "CompressionRange"
+
+[[lean_lib]]
+name = "CostSelection"
+
+[[lean_lib]]
+name = "CostRealization"
+
+[[lean_lib]]
+name = "LabelCenter"
+
+[[lean_lib]]
+name = "LabelClosure"
+
+[[lean_lib]]
+name = "LabelBox"
+
+[[lean_lib]]
+name = "ReferenceFall"
+
+[[lean_lib]]
+name = "ExteriorLabel"
+
+[[lean_lib]]
+name = "LabelBounds"
+
+[[lean_lib]]
+name = "LabelSmall"
+
+[[lean_lib]]
+name = "PlaneBox"
+
+[[lean_lib]]
+name = "RegionFamily"
+
+[[lean_lib]]
+name = "InteriorMargin"
+
+[[lean_lib]]
+name = "PrefixRates"
+
+[[lean_lib]]
+name = "CostScale"
+
+[[lean_lib]]
+name = "SharedBounds"
+
+[[lean_lib]]
+name = "SharedMargin"
+
+[[lean_lib]]
+name = "SharedClosure"
+
+[[lean_lib]]
+name = "SpatialWords"
+
+[[lean_lib]]
+name = "CellDilation"
+
+[[lean_lib]]
+name = "RayTaylor"
+
+[[lean_lib]]
+name = "RayJet"
+
+[[lean_lib]]
+name = "RayAverage"
+
+[[lean_lib]]
+name = "RayMass"
+
+[[lean_lib]]
+name = "RayEmbedding"
+
+[[lean_lib]]
+name = "BoxFamily"
+
+[[lean_lib]]
+name = "ChartSpacing"
+
+[[lean_lib]]
+name = "EntryEnvelope"
+
+[[lean_lib]]
+name = "ReferenceRegion"
+
+[[lean_lib]]
+name = "RegularWindow"
+
+[[lean_lib]]
+name = "GraphInterval"
+
+[[lean_lib]]
+name = "CellControl"
+
+[[lean_lib]]
+name = "PrefixSmall"
+
+[[lean_lib]]
+name = "Provisional"
+
+[[lean_lib]]
+name = "GraphRate"
+
+[[lean_lib]]
+name = "StableBox"
+
+[[lean_lib]]
+name = "GraphPath"
+
+[[lean_lib]]
+name = "ClosedHorizon"
+
+[[lean_lib]]
+name = "BoxContact"
+
+[[lean_lib]]
+name = "EntryControl"
+
+[[lean_lib]]
+name = "EntryShift"
+
+[[lean_lib]]
+name = "EntryChart"
+
+[[lean_lib]]
+name = "EntryEquation"
+
+[[lean_lib]]
+name = "EntryDensity"
+
+[[lean_lib]]
+name = "EntryJet"
+
+[[lean_lib]]
+name = "EntryCompare"
+
+[[lean_lib]]
+name = "EntryLipschitz"
+
+[[lean_lib]]
+name = "EntryTransfer"
+
+[[lean_lib]]
+name = "EntryJacobian"
+
+[[lean_lib]]
+name = "PhysicalBox"
+
+[[lean_lib]]
+name = "RegComm"
+
+[[lean_lib]]
+name = "RegEquation"
+
+[[lean_lib]]
+name = "RegSource"
+
+[[lean_lib]]
+name = "RegTest"
+
+[[lean_lib]]
+name = "RegCoeff"
+
+[[lean_lib]]
+name = "RegPoint"
+
+[[lean_lib]]
+name = "RegTools"
+
+[[lean_lib]]
+name = "RegSlab"
+
+[[lean_lib]]
+name = "RegComparison"
+
+[[lean_lib]]
+name = "RegRestrict"
+
+[[lean_lib]]
+name = "RegInitial"
+
+[[lean_lib]]
+name = "RegData"
+
+[[lean_lib]]
+name = "RegBox"
+
+[[lean_lib]]
+name = "ConeBase"
+
+[[lean_lib]]
+name = "ConeFlow"
+
+[[lean_lib]]
+name = "BranchData"
+
+[[lean_lib]]
+name = "BranchUniform"
+
+[[lean_lib]]
+name = "BranchInverse"
+
+[[lean_lib]]
+name = "BranchRestart"
+
+[[lean_lib]]
+name = "ConeStrip"
+
+[[lean_lib]]
+name = "ConeBox"
+
+[[lean_lib]]
+name = "PlaneDatum"
+
+[[lean_lib]]
+name = "PlaneInvert"
+
+[[lean_lib]]
+name = "PlaneMinimum"
+
+[[lean_lib]]
+name = "PlaneLift"
+
+[[lean_lib]]
+name = "PlaneOuter"
+
+[[lean_lib]]
+name = "PlaneCut"
+
+[[lean_lib]]
+name = "PlaneWindow"
+
+[[lean_lib]]
+name = "PlaneCell"
+
+[[lean_lib]]
+name = "LevelInverse"
+
+[[lean_lib]]
+name = "LevelRecover"
+
+[[lean_lib]]
+name = "LevelCell"
+
+[[lean_lib]]
+name = "LevelInterval"
+
+[[lean_lib]]
+name = "OuterInverse"
+
+[[lean_lib]]
+name = "LevelStability"
+
+[[lean_lib]]
+name = "LevelTransfer"
+
+[[lean_lib]]
+name = "PlaneContact"
+
+[[lean_lib]]
+name = "LevelOpen"
+
+[[lean_lib]]
+name = "LevelPatch"
+
+[[lean_lib]]
+name = "LevelFamily"
+
+[[lean_lib]]
+name = "PlaneReduce"
+
+[[lean_lib]]
+name = "LevelBlowup"
+
+[[lean_lib]]
+name = "FirstSlope"
+
+[[lean_lib]]
+name = "Relabel"
+
+[[lean_lib]]
+name = "WallTransfer"
+
+[[lean_lib]]
+name = "NativeRun"
+
+[[lean_lib]]
+name = "SideMatch"
+
+[[lean_lib]]
+name = "WallBudget"
+
+[[lean_lib]]
+name = "CoreData"
+
+[[lean_lib]]
+name = "CoreGain"
+
+[[lean_lib]]
+name = "CoreWalls"
+
+[[lean_lib]]
+name = "CoreFamily"
+
+[[lean_lib]]
+name = "CoreContact"
+
+[[lean_lib]]
+name = "FiberWindow"
+
+[[lean_lib]]
+name = "FiberMinimum"
+
+[[lean_lib]]
+name = "FiberCubic"
+
+[[lean_lib]]
+name = "FiberJet"
+
+[[lean_lib]]
+name = "PositionLimit"
+
+[[lean_lib]]
+name = "FiberLocate"
+
+[[lean_lib]]
+name = "FiberTrace"
+
+[[lean_lib]]
+name = "FiberShape"
+
+[[lean_lib]]
+name = "LabelContact"
+
+[[lean_lib]]
+name = "LabelGradient"
+
+[[lean_lib]]
+name = "LabelRates"
+
+[[lean_lib]]
+name = "CoreCusp"
+
+[[lean_lib]]
+name = "SpectralFirst"
+
+[[lean_lib]]
+name = "SpectralLaw"
+
+[[lean_lib]]
+name = "SpectralJet"
+
+[[lean_lib]]
+name = "SpectralEntry"
+
+[[lean_lib]]
+name = "EntryEquationGerm"
+
+[[lean_lib]]
+name = "SliceEquation"
+
+[[lean_lib]]
+name = "SpectralScalar"
+
+[[lean_lib]]
+name = "SpectralRange"
+
+[[lean_lib]]
+name = "SpectralSlope"
+
+[[lean_lib]]
+name = "PhysicalEquation"
+
+[[lean_lib]]
+name = "SpectralBounds"
+
+[[lean_lib]]
+name = "PhysicalCusp"
+
+[[lean_lib]]
+name = "PlaneCorridor"
+
+[[lean_lib]]
+name = "WallArc"
+
+[[lean_lib]]
+name = "PatchCover"
+
+[[lean_lib]]
+name = "BandClearance"
+
+[[lean_lib]]
+name = "PlaneWalls"
+
+[[lean_lib]]
+name = "PlaneTests"
+
+[[lean_lib]]
+name = "TimePrefix"
+
+[[lean_lib]]
+name = "FieldTransfer"
+
+[[lean_lib]]
+name = "CubicDistance"
+
+[[lean_lib]]
+name = "CuspScale"
+
+[[lean_lib]]
+name = "EulerianRate"
+
+[[lean_lib]]
+name = "FieldLabels"
+
+[[lean_lib]]
+name = "PhysicalRadius"
+
+[[lean_lib]]
+name = "PointwiseCusp"
+
+[[lean_lib]]
+name = "PlaneCusp"
+
+[[lean_lib]]
+name = "CompactRoots"
+
+[[lean_lib]]
+name = "JetSegment"
+
+[[lean_lib]]
+name = "JetCloseness"
+
+[[lean_lib]]
+name = "JetDomain"
+
+[[lean_lib]]
+name = "PlaneTrace"
+
+[[lean_lib]]
+name = "JetCompact"
+
+[[lean_lib]]
+name = "UniversalPair"
+
+[[lean_lib]]
+name = "JetCharts"
+
+[[lean_lib]]
+name = "ArcCell"
+
+[[lean_lib]]
+name = "TrackBox"
+
+[[lean_lib]]
+name = "ArcRoots"
+
+[[lean_lib]]
+name = "ArcJet"
+
+[[lean_lib]]
+name = "TrackTrace"
+
+[[lean_lib]]
+name = "ArcSample"
+
+[[lean_lib]]
+name = "SampleIndex"
+
+[[lean_lib]]
+name = "RegularArc"
+
+[[lean_lib]]
+name = "ArcBudget"
+
+[[lean_lib]]
+name = "ReferenceSlabs"
+
+[[lean_lib]]
+name = "RegularStrip"
+
+[[lean_lib]]
+name = "RegularCusp"
+
+[[lean_lib]]
+name = "EarlyBound"
+
+[[lean_lib]]
+name = "InitialMass"
+
+[[lean_lib]]
+name = "EarlyFlow"
+
+[[lean_lib]]
+name = "AuxiliarySolve"
+
+[[lean_lib]]
+name = "CutoffPeriod"
+
+[[lean_lib]]
+name = "DataSupply"
+
+[[lean_lib]]
+name = "SideGap"
+
+[[lean_lib]]
+name = "RestartCut"
+
+[[lean_lib]]
+name = "FootCover"
+
+[[lean_lib]]
+name = "FootAgreement"
+
+[[lean_lib]]
+name = "PreTime"
+
+[[lean_lib]]
+name = "PreInverse"
+
+[[lean_lib]]
+name = "PreLabel"
+
+[[lean_lib]]
+name = "PreEquation"
+
+[[lean_lib]]
+name = "PreSlab"
+
+[[lean_lib]]
+name = "PreReference"
+
+[[lean_lib]]
+name = "RawCusp"
+
+[[lean_lib]]
+name = "Cylinder"
+
+[[lean_lib]]
+name = "CylinderMass"
+
+[[lean_lib]]
+name = "CenterWindow"
+
+[[lean_lib]]
+name = "ForwardDomain"
+
+[[lean_lib]]
+name = "ReverseSystem"
+
+[[lean_lib]]
+name = "MaximalInterval"
+
+[[lean_lib]]
+name = "OuterProfile"
+
+[[lean_lib]]
+name = "FiniteCusp"
+
+[[lean_lib]]
+name = "SlabFlow"
+
+[[lean_lib]]
+name = "GlobalTube"
+
+[[lean_lib]]
+name = "FiniteSpeed"
+
+[[lean_lib]]
+name = "OpenSolution"
+
+[[lean_lib]]
+name = "PhysicalMax"
+
+[[lean_lib]]
+name = "LocalEvolution"
+
+[[lean_lib]]
+name = "ArcPropagation"
+
+[[lean_lib]]
+name = "OuterTransfer"
+
+[[lean_lib]]
+name = "MaximalCusp"
+
+[[lean_lib]]
+name = "CenterMass"
+
+[[lean_lib]]
+name = "CuspRun"
+
+[[lean_lib]]
+name = "PlaneEvolution"
+
+[[lean_lib]]
+name = "EarlyFaces"
+
+[[lean_lib]]
+name = "PreTube"
+
+[[lean_lib]]
+name = "EarlyCylinder"
+
+[[lean_lib]]
+name = "GlobalData"
+
+[[lean_lib]]
+name = "CylinderSolve"
+
+[[lean_lib]]
+name = "UniformPointwise"
+
+[[lean_lib]]
+name = "LimitContact"
+
+[[lean_lib]]
+name = "UniformPath"
+
+[[lean_lib]]
+name = "SmoothResult"
+
+[[lean_lib]]
+name = "PlaneRun"
+
+[[lean_lib]]
+name = "UniformRestart"
+
+[[lean_lib]]
+name = "SliceNorm"
+
+[[lean_lib]]
+name = "ContactPath"
+
+[[lean_lib]]
+name = "UniformSlice"
+
+[[lean_lib]]
+name = "AwayEnergy"
+
+[[lean_lib]]
+name = "EarlyUniform"
+
+[[lean_lib]]
+name = "PatchStability"
+
+[[lean_lib]]
+name = "JoinField"
+
+[[lean_lib]]
+name = "PathLimit"
+
+[[lean_lib]]
+name = "ProfileTime"
+
+[[lean_lib]]
+name = "SliceTrace"
+
+[[lean_lib]]
+name = "EarlyJets"
+
+[[lean_lib]]
+name = "EarlyEnergy"
+
+[[lean_lib]]
+name = "EarlyBackground"
+
+[[lean_lib]]
+name = "WholeFamily"
+
+[[lean_lib]]
+name = "JetLimit"
+
+[[lean_lib]]
+name = "EquationLimit"
+
+[[lean_lib]]
+name = "LocalStability"
+
+[[lean_lib]]
+name = "PhysicalLimit"
+
+[[lean_lib]]
+name = "CylinderCusp"
+
+[[lean_lib]]
+name = "ReferenceMargin"
+
+[[lean_lib]]
+name = "EarlyGlue"
+
+[[lean_lib]]
+name = "EarlyRestart"
+
+[[lean_lib]]
+name = "TimeSelection"
+
+[[lean_lib]]
+name = "TimeRigidity"
+
+[[lean_lib]]
+name = "InitialUniform"
+
+[[lean_lib]]
+name = "InitialCompletion"
+
+[[lean_lib]]
+name = "ChooseReference"
+
+[[lean_lib]]
+name = "LiftRegion"
+
+[[lean_lib]]
+name = "ComparisonCusp"
+
+[[lean_lib]]
+name = "Representative"
+
+[[lean_lib]]
+name = "NeighborTrace"
+
+[[lean_lib]]
+name = "FixedRestart"
+
+[[lean_lib]]
+name = "StateBuffer"
+
+[[lean_lib]]
+name = "CompactMetric"
+
+[[lean_lib]]
+name = "PhysicalSystem"
+
+[[lean_lib]]
+name = "AutoBoxes"
+
+[[lean_lib]]
+name = "PhysicalBoxes"
+
+[[lean_lib]]
+name = "TraceNeighborhood"
+
+[[lean_lib]]
+name = "SliceAddition"
+
+[[lean_lib]]
+name = "CutoffEnergy"
+
+[[lean_lib]]
+name = "CauchyTheory"
+
+[[lean_lib]]
+name = "StateDomain"
+
+[[lean_lib]]
+name = "RestartTime"
+
+[[lean_lib]]
+name = "CellParts"
+
+[[lean_lib]]
+name = "CellStrong"
+
+[[lean_lib]]
+name = "CellReverse"
+
+[[lean_lib]]
+name = "CellBall"
+
+[[lean_lib]]
+name = "CellWeak"
+
+[[lean_lib]]
+name = "JetData"
+
+[[lean_lib]]
+name = "CellInterior"
+
+[[lean_lib]]
+name = "JetSeparation"
+
+[[lean_lib]]
+name = "WeakJetPair"
+
+[[lean_lib]]
+name = "JetTest"
+
+[[lean_lib]]
+name = "JetUniqueness"
+
+[[lean_lib]]
+name = "JetDevelopment"
+
+[[lean_lib]]
+name = "ClassicalCusp"
+
+[[lean_lib]]
+name = "OriginalDomain"
+
+[[lean_lib]]
+name = "SmoothCusp"
+
+[[lean_lib]]
+name = "CartesianAxes"
+
+[[lean_lib]]
+name = "CartesianMeasure"
+
+[[lean_lib]]
+name = "CartesianCusp"
+
+[[lean_lib]]
+name = "ConvSquare"
+
+[[lean_lib]]
+name = "FatouSquare"
+
+[[lean_lib]]
+name = "LocalSquare"
+
+[[lean_lib]]
+name = "WeakCellLp"
+
+[[lean_lib]]
+name = "WeakConvolution"
+
+[[lean_lib]]
+name = "SobolevMollifier"
+
+[[lean_lib]]
+name = "WeakUnique"
+
+[[lean_lib]]
+name = "MollifierLimit"
+
+[[lean_lib]]
+name = "SmoothLift"
+
+[[lean_lib]]
+name = "LiftedJet"
+
+[[lean_lib]]
+name = "AxialDilation"
+
+[[lean_lib]]
+name = "AxialCompact"
+
+[[lean_lib]]
+name = "AxialIntegral"
+
+[[lean_lib]]
+name = "AxialLimit"
+
+[[lean_lib]]
+name = "SupportSqueeze"
+
+[[lean_lib]]
+name = "SobolevData"
+
+[[lean_lib]]
+name = "WeakTest"
+
+[[lean_lib]]
+name = "WeakCommutation"
+
+[[lean_lib]]
+name = "WeakSupport"
+
+[[lean_lib]]
+name = "WeakSymmetry"
+
+[[lean_lib]]
+name = "SobolevSum"
+
+[[lean_lib]]
+name = "SobolevRows"
+
+[[lean_lib]]
+name = "SobolevApproximation"
+
+[[lean_lib]]
+name = "SobolevDensity"
+
+[[lean_lib]]
+name = "CellPeriodicTrace"
+
+[[lean_lib]]
+name = "CylinderTrace"
+
+[[lean_lib]]
+name = "SupportIntegral"
+
+[[lean_lib]]
+name = "PeriodicIntegral"
+
+[[lean_lib]]
+name = "PeriodicBox"
+
+[[lean_lib]]
+name = "CylinderData"
+
+[[lean_lib]]
+name = "SobolevCusp"
+
+[[lean_lib]]
+name = "EulerMatrices"
+
+[[lean_lib]]
+name = "EulerSymbols"
+
+[[lean_lib]]
+name = "EulerNormal"
+
+[[lean_lib]]
+name = "EulerRegular"
+
+[[lean_lib]]
+name = "EulerComponents"
+
+[[lean_lib]]
+name = "EulerKernel"
+
+[[lean_lib]]
+name = "EulerOrientation"
+
+[[lean_lib]]
+name = "EulerGraph"
+
+[[lean_lib]]
+name = "EulerWave"
+
+[[lean_lib]]
+name = "EulerDomain"
+
+[[lean_lib]]
+name = "EulerProblem"
+
+[[lean_lib]]
+name = "EulerEquations"
+
+[[lean_lib]]
+name = "EulerSpectrum"
+
+[[lean_lib]]
+name = "EulerTransport"
+
+[[lean_lib]]
+name = "EulerPressure"
+
+[[lean_lib]]
+name = "EulerFluid"
+
+[[lean_lib]]
+name = "EulerFamilies"
+
+[[lean_lib]]
+name = "EulerBuffer"
+
+[[lean_lib]]
+name = "EulerSmooth"
+
+[[lean_lib]]
+name = "EulerSobolev"
+
+[[lean_lib]]
+name = "EulerPulse"
+
+[[lean_lib]]
+name = "EulerAmplitude"
+
+[[lean_lib]]
+name = "EulerCompression"
+
+[[lean_lib]]
+name = "EulerPulseCusp"
+
+[[lean_lib]]
+name = "LocalCauchyLimit"
+
+[[lean_lib]]
+name = "BranchSystem"
+
+[[lean_lib]]
+name = "BranchLinear"
+
+[[lean_lib]]
+name = "BranchResidual"
+
+[[lean_lib]]
+name = "ImplicitBranch"
+
+[[lean_lib]]
+name = "BranchDatum"
+
+[[lean_lib]]
+name = "BranchSolve"
+
+[[lean_lib]]
+name = "BranchRegion"
+
+[[lean_lib]]
+name = "CartesianSystem"
+
+[[lean_lib]]
+name = "CartesianScale"
+
+[[lean_lib]]
+name = "CartesianFamily"
+
+[[lean_lib]]
+name = "CartesianBounded"
+
+[[lean_lib]]
+name = "CartesianResponse"
+
+[[lean_lib]]
+name = "CartesianNorm"
+
+[[lean_lib]]
+name = "TerminalPosition"
+
+[[lean_lib]]
+name = "TerminalCusp"
+
+[[lean_lib]]
+name = "AbstractCusp"
+
+[[lean_lib]]
+name = "AbstractEstimates"
+
+[[lean_lib]]
+name = "AbstractSmooth"
+
+[[lean_lib]]
+name = "AbstractSobolev"
+
+[[lean_lib]]
+name = "SlabSystem"
+
+[[lean_lib]]
+name = "SlabCone"
+
+[[lean_lib]]
+name = "SlabVolume"
+
+[[lean_lib]]
+name = "SlabInput"
+
+[[lean_lib]]
+name = "SlabBounds"
+
+[[lean_lib]]
+name = "SlabUniform"
+
+[[lean_lib]]
+name = "SlabCauchy"
+
+[[lean_lib]]
+name = "SlabJets"
+
+[[lean_lib]]
+name = "SlabComparison"
+
+[[lean_lib]]
+name = "SlabExtension"
+
+[[lean_lib]]
+name = "PrefixLimit"
+
+[[lean_lib]]
+name = "SlabPassage"
+
+[[lean_lib]]
+name = "PrefixRigidity"
+
+[[lean_lib]]
+name = "PrefixDevelopment"
+
+[[lean_lib]]
+name = "PrefixCylinder"
+
+[[lean_lib]]
+name = "PrefixCusp"
+
+[[lean_lib]]
+name = "ClassicalSlab"
+
+[[lean_lib]]
+name = "CauchyLift"
+
+[[lean_lib]]
+name = "ZerothCurrent"
+
+[[lean_lib]]
+name = "ZerothCone"
+
+[[lean_lib]]
+name = "ZerothValue"
+
+[[lean_lib]]
+name = "ZerothUniqueness"
+
+[[lean_lib]]
+name = "LocalExistence"
+
+[[lean_lib]]
+name = "PrefixTrace"
+
+[[lean_lib]]
+name = "ClassicalLifespan"
+
+[[lean_lib]]
+name = "ClosedDerivative"
+
+[[lean_lib]]
+name = "RightTrace"
+
+[[lean_lib]]
+name = "RightClassical"
+
+[[lean_lib]]
+name = "FiniteDevelopment"
+
+[[lean_lib]]
+name = "FiniteCauchy"
+
+[[lean_lib]]
+name = "CompactSmooth"
+
+[[lean_lib]]
+name = "StrongHilbert"
+
+[[lean_lib]]
+name = "StrongCriterion"
+
+[[lean_lib]]
+name = "StrongTime"
+
+[[lean_lib]]
+name = "StrongWeak"
+
+[[lean_lib]]
+name = "StrongSeparate"
+
+[[lean_lib]]
+name = "StrongRows"
+
+[[lean_lib]]
+name = "StrongContinuity"
+
+[[lean_lib]]
+name = "StrongUniform"
+
+[[lean_lib]]
+name = "StrongInitial"
+
+[[lean_lib]]
+name = "StrongRaise"
+
+[[lean_lib]]
+name = "StrongTop"
+
+[[lean_lib]]
+name = "StrongParts"
+
+[[lean_lib]]
+name = "StrongInterpolate"
+
+[[lean_lib]]
+name = "StrongInduction"
+
+[[lean_lib]]
+name = "StrongVolume"
+
+[[lean_lib]]
+name = "StrongTail"
+
+[[lean_lib]]
+name = "StrongExterior"
+
+[[lean_lib]]
+name = "StrongComparison"
+
+[[lean_lib]]
+name = "StrongCylinder"
+
+[[lean_lib]]
+name = "StrongCell"
+
+[[lean_lib]]
+name = "StrongPassage"
+
+[[lean_lib]]
+name = "StrongTrace"
+
+[[lean_lib]]
+name = "StrongFlow"
+
+[[lean_lib]]
+name = "StrongSobolev"
+
+[[lean_lib]]
+name = "StrongCauchy"

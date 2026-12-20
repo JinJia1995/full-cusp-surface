@@ -1,0 +1,21 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+Mathlib: c44e0c8ee63ca166450922a373c7409c5d26b00b
+All hypotheses, quantifiers, and old conclusions match exactly.
+'Cusp.Branch.Symmetric.native3_atlas_preserves_original_statement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Cusp.Branch.Symmetric.strong_order_native3_terminal_atlas: 54982 transitive declarations; axioms [Quot.sound,
+ Classical.choice,
+ propext]
+Cusp.Cartesian.terminal_cusp_atlas_from_approximation: 39525 transitive declarations; axioms [Quot.sound,
+ Classical.choice,
+ propext]
+Cusp.Cartesian.all_first_points_from_approximation: 38860 transitive declarations; axioms [Quot.sound,
+ Classical.choice,
+ propext]
+Cusp.StripNorm.closed_chart_left_profiles: 26716 transitive declarations; axioms [Quot.sound, Classical.choice, propext]
+
+Negative controls (expected rejections):
+Unexpected dependency at TerminalAtlasAudit.atlasAuditNegative: [TerminalAtlasAudit.atlasAuditExtraAxiom]
+Unexpected dependency at TerminalAtlasAudit.atlasAuditNegative: [sorryAx]

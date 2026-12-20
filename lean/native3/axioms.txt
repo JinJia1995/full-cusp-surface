@@ -1,0 +1,2 @@
+'Cusp.Branch.Symmetric.native_localExistence3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cusp.Branch.Symmetric.strong_order_native3' depends on axioms: [propext, Classical.choice, Quot.sound]
