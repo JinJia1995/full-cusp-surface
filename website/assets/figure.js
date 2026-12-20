@@ -280,7 +280,8 @@ const stage=get('cantor-stage'), figure=get('cantor-figure'), dialog=get('cantor
 const svg=get('surface'), geometry=get('geometry'), expand=get('expand-cantor');
 const play=get('play-time'), seek=get('time'), output=get('time-readout');
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-let seconds=10, playing=false, visible=false, startOnView=!reduced.matches;
+// The initial still shows first contact. Only a deliberate seek makes it a playback position.
+let seconds=10, playing=false, visible=false, preview=true;
 let frame=0,previous=0,mode='',rendered='';
 function refresh(){
   const t=clock(seconds);
@@ -327,14 +328,14 @@ function setPlaying(active){
   schedule();
 }
 function jump(to){
-  startOnView=false;
+  preview=false;
   seconds=to;
   setPlaying(false);
   refresh();
 }
 play.addEventListener('click',()=>{
-  if(!playing&&(seconds>=duration||startOnView))seconds=0;
-  startOnView=false;
+  if(!playing&&(seconds>=duration||preview))seconds=0;
+  preview=false;
   refresh();
   setPlaying(!playing);
 });
@@ -359,14 +360,14 @@ function zoom(enlarge){
 expand.addEventListener('click',()=>dialog.open?dialog.close():zoom(true));
 dialog.addEventListener('close',()=>zoom(false));
 document.addEventListener('visibilitychange',schedule);
-reduced.addEventListener('change',()=>{if(reduced.matches)jump(10)});
+reduced.addEventListener('change',()=>{if(reduced.matches&&playing)setPlaying(false)});
 new ResizeObserver(refresh).observe(stage);
 window.addEventListener('resize',refresh);
 refresh();
 new IntersectionObserver(([entry])=>{
   visible=entry.isIntersecting;
-  if(visible&&startOnView){
-    startOnView=false;
+  if(visible&&preview&&!reduced.matches){
+    preview=false;
     seconds=0;
     refresh();
     setPlaying(true);
