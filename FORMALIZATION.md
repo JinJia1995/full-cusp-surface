@@ -141,4 +141,6 @@ To see why the sequence belongs to the correct field, compare the flat-time cons
 
 Run the [root verification command](README.md#verification). The [checker](lean/full_cusp/verify.py) imports the listed modules, checks an application of the theorem with exactly the displayed inputs, verifies the required declarations and follows the axiom dependencies of every safe declaration in the full surface modules. See the [build and replay record](lean/full_cusp/README.md#verification).
 
-The kernel checks the formal statement in the conventions described above. Identifying the periodic lift with the torus, converting between equivalent norms, and reading the English wording against the definitions are mathematical steps in this correspondence. The four physical applications and any evolution after breakdown lie outside Theorem 1.1.
+The kernel checks the formal statement in the conventions described above. Identifying the periodic lift with the torus, converting between equivalent norms, and reading the English wording against the definitions are mathematical steps in this correspondence.
+
+The first singular time is $`T=\min_y \mathcal T(y)`$. At each transverse position $`y`$ where $`\mathcal T(y)>T`$, Theorem 1.1 describes the same classical solution for $`T<t<\mathcal T(y)`$. The four physical applications and the continuation of the solution through a cusp by a discontinuous shock lie outside the formalized theorem.
