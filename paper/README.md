@@ -6,9 +6,13 @@ The [preferred citation](../README.md#citation) follows the current bibliographi
 
 [Website](https://jinjia1995.github.io/full-cusp-surface/) · [Theorem and illustration](https://jinjia1995.github.io/full-cusp-surface/#theorem) · [Copy a citation](https://jinjia1995.github.io/full-cusp-surface/#citation)
 
+**[Current guide to Theorem 1.1](../FORMALIZATION.md)** · **[Current verification instructions](../README.md#verification)**
+
+The current guide explains how the classical solution is followed after the first singular time. The checker also handles Finder metadata on macOS. These updates leave the PDF and Lean sources unchanged. The links below preserve each revision as it appeared.
+
 ## 20 December 2026
 
-**Preprint, 255 pages.** [PDF](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf) · [Theorem 1.1 in Lean](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/lean/full_cusp/modules/FullCuspPaperMain.lean) · [Paper and Lean](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/FORMALIZATION.md) · [Source tree](https://github.com/JinJia1995/full-cusp-surface/tree/96e6b35527c33067c8cb0b96d2e5931df4d0764d)
+**Preprint, 255 pages.** [PDF](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf) · [Theorem 1.1 in Lean](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/lean/full_cusp/modules/FullCuspPaperMain.lean) · [Paper and Lean at this revision](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/FORMALIZATION.md) · [Source tree](https://github.com/JinJia1995/full-cusp-surface/tree/96e6b35527c33067c8cb0b96d2e5931df4d0764d)
 
 Jin Jia and Tao Luo. *Formation of the Full Cusp Surface for a Simple, Genuinely Nonlinear Characteristic Family near Plane Symmetry.* Preprint, 2026.
 
