@@ -95,14 +95,10 @@ V_{k;a,b}&=\mathring T^a\mathring X^b(U-\mathring U_k).
 
 Both fields are prescribed. No derivative of the unknown normal occurs when a derivative hits a coefficient of a commutation field. **We first commute and then integrate between the actual characteristics.** In particular, the normal that enters the boundary flux has never been commuted $`N`$ times.
 
-For example, let $`r_j`$ be an orthonormal eigenbasis of $`C(U,-\widehat T)`$ in the state inner product, with eigenvalues in increasing order. Through a leaf of the fastest family the outgoing flux of a column $`V`$ is
+For example, let $`r_j`$ be an orthonormal eigenbasis of $`C(U,-\widehat T)`$ in the state inner product, with eigenvalues in nondecreasing order. Expand the column $`V`$ in this basis. The matrix $`\lambda_m I-C(U,-\widehat T)`$ annihilates $`r_m`$, so the outgoing flux through a leaf of the fastest family is
 
 ```math
-\begin{aligned}
-&\langle V,(\lambda_m I-C(U,-\widehat T))V\rangle\\
-&\qquad=\sum_{j<m}(\lambda_m-\lambda_j)
-                 \langle V,r_j\rangle^2 .
-\end{aligned}
+\langle V,(\lambda_m I-C(U,-\widehat T))V\rangle = \sum_{j=1}^{m-1}(\lambda_m-\lambda_j)\langle V,r_j\rangle^2.
 ```
 
 This controls the other families where the gaps stay positive. The component along $`r_m`$ needs an interior estimate. On the plane fan write $`r=\partial_{\mathring u}\mathring V_0`$ for the derivative of the leading profile. Differentiate $`C_1 r=\mathring u r`$ and pair with $`r`$. The terms with $`\partial_{\mathring u}r`$ cancel by symmetry, leaving
@@ -1402,14 +1398,14 @@ m(t,y)&=\min_{|a|\leq r}J(t,a,y),\\
 \end{aligned}
 ```
 
-When $`\mu`$ reaches zero, $`m`$ may still be positive on most transverse lines. A bound based on complete horizontal slices stops at the earliest contact. To reach a prescribed line the paper changes time by $`t=sg(y)`$ with $`g`$ positive and close to one. The transverse derivative at fixed $`s`$ is now
+When $`\mu`$ reaches zero, $`m`$ may still be positive for most transverse positions $`y`$. A bound based on complete horizontal slices stops at the earliest contact. To reach a prescribed line the paper changes time by $`t=sg(y)`$ with $`g`$ positive and close to one. The transverse derivative at fixed $`s`$ is now
 
 ```math
 \partial_i[J(sg(y),a,y)]
  =J_{y_i}+s(\partial_i g)J_t .
 ```
 
-At a zero on a complete last slice this derivative vanishes by nonnegativity. The physical derivative $`J_{y_i}`$ alone need not vanish at a later contact. Five transport equations realize these changes within one autonomous system. For a prescribed $`y^0`$ we normalize $`g(y^0)=1`$ and vary the two slopes of a slightly bent slice. The argument in §14 maximizes the time reached at $`y^0`$ and shows that a maximizing slice has a contact there. Agreement in physical coordinates on overlaps is needed before the resulting contact times can be assembled into a surface. Sections 12–17 prove this agreement, the covering property and the comparison with the greatest classical development.
+At a zero on a complete last slice this derivative vanishes by nonnegativity. At a later contact, $`J_{y_i}`$ need not vanish. Here $`J_{y_i}`$ differentiates the spacing at fixed physical time $`t`$ and amplitude $`a`$. Holding $`x=\Phi(t,a,y)`$ fixed instead would give $`J_{y_i}-(K_i/J)J_a`$ before contact, since $`K_i=\partial_i\Phi`$ and $`\Phi_a=J`$. Five transport equations realize these changes within one autonomous system. For a prescribed $`y^0`$ we normalize $`g(y^0)=1`$ and vary the two slopes of a slightly bent slice. The argument in §14 maximizes the time reached at $`y^0`$ and shows that a maximizing slice has a contact there. Agreement in physical coordinates on overlaps is needed before the resulting contact times can be assembled into a surface. Sections 12–17 prove this agreement, the covering property and the comparison with the greatest classical development.
 
 At contact on each line we have $`J=J_a=0`$, $`J_{aa}>0`$ and $`J_t<0`$. Let $`A_*`$ denote the contact label and $`X_*`$ its position on this line. Since $`\Phi_a=J`$, integration at the contact time gives
 
@@ -1435,7 +1431,7 @@ Here the cube root is real on both sides. Its coefficient is nonzero. Before con
 
 ### Which points are first?
 
-The cubic calculation holds on each transverse line. It does not select the lines on which contact occurs first. In the three-dimensional case of [Alinhac's wave equation paper, Theorems 2′ and 3](https://doi.org/10.1353/ajm.2001.0037), the assumption on the radiation field selects a unique first point. More precisely, if $`R_1`$ is the linear radiation field, $`\rho`$ the retarded radial variable and $`g(\omega)`$ the quadratic interaction coefficient in direction $`\omega`$, he assumes that $`g(\omega)\partial_\rho^2 R_1`$ has a unique, strictly positive, nondegenerate maximum. In his local coordinates the spacing has a single zero on the first singular slice, with positive definite Hessian in the label and angular variables.
+The cubic calculation holds on every longitudinal line. To find the lines on which contact occurs first, one must also minimize $`\mathcal T(y)`$ over the transverse positions $`y`$. In the three-dimensional case of [Alinhac's wave equation paper, Theorems 2′ and 3](https://doi.org/10.1353/ajm.2001.0037), the assumption on the radiation field selects a unique first point. More precisely, if $`R_1`$ is the linear radiation field, $`\rho`$ the retarded radial variable and $`g(\omega)`$ the quadratic interaction coefficient in direction $`\omega`$, he assumes that $`g(\omega)\partial_\rho^2 R_1`$ has a unique, strictly positive, nondegenerate maximum. In his local coordinates the spacing has a single zero on the first singular slice, with positive definite Hessian in the label and angular variables.
 
 For our plane wave all transverse positions reach contact together. Theorem 1.1 allows many positions to remain first after perturbation. With $`T=\min_y\mathcal T(y)`$, the first points are precisely
 

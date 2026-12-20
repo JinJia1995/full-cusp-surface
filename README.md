@@ -3,7 +3,7 @@
 **Jin Jia** · School of Mathematics, Hunan University · <jiajin2023@hnu.edu.cn>  
 **Tao Luo** · Department of Mathematics, City University of Hong Kong · <taoluo@cityu.edu.hk>
 
-This paper studies shock formation near a plane simple wave in three-dimensional symmetrizable first-order hyperbolic systems. The first cusps can form simultaneously at many transverse positions. Theorem 1.1 follows the same classical solution to the cusp on every transverse line, including those that reach contact later. The characteristic family may have intermediate speed.
+This paper studies shock formation near a plane simple wave in three-dimensional symmetrizable first-order hyperbolic systems. The first cusps can form simultaneously at many transverse positions. At each fixed transverse position, Theorem 1.1 follows the same classical solution up to the cusp on the corresponding longitudinal line. This includes lines that reach contact after the first singular time. The characteristic family may have intermediate speed.
 
 **[Paper website](https://jinjia1995.github.io/full-cusp-surface/)** · **[Paper (PDF)](paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf)** · [Main ideas](summary%20of%20main%20ideas.markdown) · [Interactive animation](https://jinjia1995.github.io/full-cusp-surface/#cantor-figure) · [Citation](#citation) · [中文导读](https://jinjia1995.github.io/full-cusp-surface/zh.html)
 
@@ -126,7 +126,7 @@ The [detailed correspondence](FORMALIZATION.md) explains the hypotheses, equatio
 
 The [summary of the main ideas](summary%20of%20main%20ideas.markdown) traces the loss of one derivative in characteristic coordinates, compares Euler flow with a slow magnetosonic wave, and derives the joint symmetric system for the state and the geometry.
 
-At fixed physical position, a longitudinal derivative costs a factor $`1/J`$. To estimate the solution as the spacing vanishes, the proof differentiates the regular equations in amplitude coordinates and combines state and slope derivatives into columns with a common symmetric principal part. The highest and lower orders use different energy tests. A family of changes of time then lets each transverse line appear as a first contact in a suitable coordinate system.
+At fixed physical position, a longitudinal derivative costs a factor $`1/J`$. To estimate the solution as the spacing vanishes, the proof differentiates the regular equations in amplitude coordinates and combines state and slope derivatives into columns with a common symmetric principal part. The highest and lower orders use different energy tests. For each prescribed transverse position, the proof then chooses a time coordinate in which that position is among the first to reach contact.
 
 | Question | Where to read |
 | --- | --- |
@@ -153,6 +153,6 @@ lake exe cache get
 bash verify-3d.sh
 ```
 
-The [script](verify-3d.sh) builds the base library, the three-dimensional local existence proof, the terminal atlas and the full surface proof. The [final check](lean/full_cusp/verify.py) applies the theorem with only its stated inputs and audits the dependencies of every safe declaration in the full surface modules.
+The [script](verify-3d.sh) builds the base library, the three-dimensional local existence proof, the terminal atlas and the full surface proof. The [final check](lean/full_cusp/verify.py) applies the theorem with only its stated inputs and audits the dependencies of every safe declaration in the full surface modules. The checker builds the last two stages in a temporary directory and removes their compiled files on exit. The default Lake target builds the base library.
 
 If the base and native three-dimensional objects are current, `bash verify-3d.sh --full-only` rebuilds both the atlas and the full surface modules. The older `--atlas-only` option stops at the first singular slice. [Verification details](lean/full_cusp/README.md#verification) · [Website source and local preview](website/README.md) · [File checksums](SHA256SUMS)
