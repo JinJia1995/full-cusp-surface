@@ -120,7 +120,7 @@ def manifest(folder, prefix):
     if prefix == "FullCusp":
         require(not mod.is_symlink() and all(p.is_file() and not p.is_symlink() for p in mod.iterdir()),
                 "Expected a flat directory of regular full cusp source files")
-        actual = {p.name for p in mod.iterdir()}
+        actual = {p.name for p in mod.iterdir() if p.name != ".DS_Store"}
     else:
         actual = {p.relative_to(mod).as_posix() for p in mod.rglob("*.lean")}
     diff = actual ^ {n + ".lean" for n in names}
