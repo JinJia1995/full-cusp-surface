@@ -2,7 +2,7 @@
 
 [Theorem 1.1](modules/FullCuspPaperMain.lean) · [Paper and Lean](../../FORMALIZATION.md) · [Verification](#verification)
 
-The [first-time theorem](../terminal_atlas/modules/TerminalNative3.lean) identifies all points where the spatial gradient becomes unbounded at the first singular time. A line at a different transverse position can still be regular at that time. The result in this directory follows **every transverse line of the same compression** up to its own contact.
+The [first-time theorem](../terminal_atlas/modules/TerminalNative3.lean) identifies all points where the spatial gradient becomes unbounded at the first singular time. A line at a different transverse position can still be regular at that time. The result in this directory follows the same classical solution on **every longitudinal line** up to its own contact. On each such line $`y`$ is fixed and $`x`$ varies.
 
 The two transverse variables have period $`2\pi`$. Write $`T(y)`$ for the contact time and $`X_*(y)`$ for the longitudinal position. The maximal classical development in the class defined below contains every point with $`0\le t<T(y)`$. On the upper graph it contains precisely the points with $`x\ne X_*(y)`$. Let $`\mathcal C`$ be the surface parametrized by $`y\mapsto(T(y),X_*(y),y)`$. Then
 
@@ -63,7 +63,7 @@ m Du
 
 ## The domain determined by the initial data
 
-A development is periodic on the cover and relatively open for nonnegative time. Each vertical segment back to the initial slice stays in the domain. The [physical cone](modules/FullCuspIntrinsic.lean) is the convex hull of all the normalized energy velocities at the current state. Past causal curves are locally absolutely continuous, with velocity in this cone almost everywhere. [Past completeness](modules/FullCuspPastCompletion.lean) allows each such segment to extend all the way to time zero.
+A development is periodic on the cover and relatively open for nonnegative time. Each vertical segment back to the initial slice stays in the domain. At a state $`v`$, the [admissible spatial velocities](modules/FullCuspIntrinsic.lean) form the convex hull $`\mathcal V(v)`$ of the normalized energy velocities in (1.16). The space-time propagation cone consists of all nonnegative multiples of $`(1,w)`$ with $`w\in\mathcal V(v)`$. A causal curve parametrized by time is locally absolutely continuous and its spatial velocity belongs to this set of admissible velocities almost everywhere. [Past completeness](modules/FullCuspPastCompletion.lean) allows each such segment to extend all the way to time zero.
 
 [`compatible_intrinsic`](modules/FullCuspMaximal.lean) proves agreement on overlaps. [`WeakMaximalBoundary`](modules/FullCuspRepresentative.lean) identifies the greatest domain as the union over developments with the same almost-everywhere initial data. Competitors may use the full open state domain. The compact set and constant speed in [`FullCuspSharp`](modules/FullCuspSharp.lean) are used to build local extensions. The [transfer to the physical cone](modules/FullCuspIntrinsicBoundary.lean) removes those restrictions from the comparison class.
 
