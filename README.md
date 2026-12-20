@@ -5,9 +5,11 @@
 
 This paper studies shock formation near a plane simple wave in three-dimensional symmetrizable first-order hyperbolic systems. The first cusps can form simultaneously at many transverse positions. Theorem 1.1 follows the same classical solution to the cusp on every transverse line, including those that reach contact later. The characteristic family may have intermediate speed.
 
-**[Paper (PDF)](paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf)** · [Main ideas](summary%20of%20main%20ideas.markdown) · [Cantor set animation](docs/animations/Cantor_Cusp_Formation.mp4) · [Citation](#citation)
+**[Paper website](https://jinjia1995.github.io/full-cusp-surface/)** · **[Paper (PDF)](paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf)** · [Main ideas](summary%20of%20main%20ideas.markdown) · [Interactive animation](https://jinjia1995.github.io/full-cusp-surface/#cantor-figure) · [Citation](#citation) · [中文导读](https://jinjia1995.github.io/full-cusp-surface/zh.html)
 
 [Lean 4 proof](lean/README.md) · [Theorem 1.1](lean/full_cusp/modules/FullCuspPaperMain.lean#L86) · [Paper and Lean](FORMALIZATION.md) · [Proof guide](lean/full_cusp/README.md) · [Verification](#verification)
+
+On the [theorem page](https://jinjia1995.github.io/full-cusp-surface/#theorem), choose **Read Theorem 1.1** to jump to the statement on page 23. The [applications](https://jinjia1995.github.io/full-cusp-surface/#applications) link to the four corollaries. The paper, animation and proof can also be read or downloaded directly from this repository.
 
 ## Abstract
 
@@ -55,7 +57,7 @@ In the class of time subgraphs with complete causal past, the greatest classical
 \Sigma_T=\{(X_*(y),y):\mathcal T(y)=T\}.
 ```
 
-**[A Cantor set of first singularities](docs/animations/Cantor_Cusp_Formation.mp4)** · English animation · 23 seconds
+**[A Cantor set of first singularities](docs/animations/Cantor_Cusp_Formation.mp4)** · [Play the interactive version](https://jinjia1995.github.io/full-cusp-surface/#cantor-figure) · English MP4 · 23 seconds
 
 In this illustration, the contact time $`\mathcal T(y)`$ attains its minimum precisely on $`C\times\{0\}`$ in the transverse torus, where $`C`$ is a scaled middle-thirds Cantor set. Red marks the first cusps. The drawing shows four steps of the Cantor construction. As time advances, black marks later cusps on the slice $`y_2=0`$, and turquoise shows all transverse positions that have reached contact.
 
@@ -138,6 +140,10 @@ At fixed physical position, a longitudinal derivative costs a factor $`1/J`$. To
 
 Jin Jia and Tao Luo. *Formation of the Full Cusp Surface for a Simple, Genuinely Nonlinear Characteristic Family near Plane Symmetry.* Preprint, 2026.
 
+[Copy citation](https://jinjia1995.github.io/full-cusp-surface/#citation) · [BibTeX](paper/Jia-Luo-2026.bib) · [RIS](paper/Jia-Luo-2026.ris) · [CFF](CITATION.cff) · [Manuscript versions](paper/README.md)
+
+The [archived PDF](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf) and the [Lean proof of this version](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/lean/full_cusp/modules/FullCuspPaperMain.lean#L86) share a fixed revision. The PDF at the top of this page follows the current manuscript.
+
 ## Verification
 
 Use [Lean 4.19.0](lean-toolchain) and the dependencies in [lake-manifest.json](lake-manifest.json). From the repository root, with Git, Bash, Python 3.8 or later and elan installed, run
@@ -149,4 +155,4 @@ bash verify-3d.sh
 
 The [script](verify-3d.sh) builds the base library, the three-dimensional local existence proof, the terminal atlas and the full surface proof. The [final check](lean/full_cusp/verify.py) applies the theorem with only its stated inputs and audits the dependencies of every safe declaration in the full surface modules.
 
-If the base and native three-dimensional objects are current, `bash verify-3d.sh --full-only` rebuilds both the atlas and the full surface modules. The older `--atlas-only` option stops at the first singular slice. [Verification details](lean/full_cusp/README.md#verification)
+If the base and native three-dimensional objects are current, `bash verify-3d.sh --full-only` rebuilds both the atlas and the full surface modules. The older `--atlas-only` option stops at the first singular slice. [Verification details](lean/full_cusp/README.md#verification) · [Website source and local preview](website/README.md) · [File checksums](SHA256SUMS)

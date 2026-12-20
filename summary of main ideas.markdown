@@ -1,6 +1,6 @@
 # Summary of the main ideas
 
-**Jin Jia and Tao Luo** · [Full paper](paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf) · [Theorem 1.1 and its proof](FORMALIZATION.md)
+**Jin Jia and Tao Luo** · [Full paper](paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf) · [Theorem 1.1 and its proof](FORMALIZATION.md) · [Interactive cusp surface](https://jinjia1995.github.io/full-cusp-surface/#cantor-figure)
 
 When a wave steepens, one would like to differentiate along the wave front. The derivative in this direction can stay bounded even when each of the two coordinate derivatives is unbounded. There is a price. The direction itself is unknown. **How many derivatives of the front does it take to estimate $`N`$ tangential derivatives of the state?**
 
