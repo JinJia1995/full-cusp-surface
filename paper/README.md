@@ -2,13 +2,23 @@
 
 Jin Jia and Tao Luo, *Formation of the Full Cusp Surface for a Simple, Genuinely Nonlinear Characteristic Family near Plane Symmetry*.
 
-The [preferred citation](../README.md#citation) follows the current bibliographic record. Each entry below links to a specific manuscript, the accompanying Lean sources and the citation files for that edition. This makes it possible to recover the page numbers and the statement of Theorem 1.1 used in an earlier reference.
+The [preferred citation](../README.md#citation) follows the current bibliographic record. The links below identify the PDF and the accompanying Lean sources for each revision. This makes it possible to recover the page numbers and the statement of Theorem 1.1 used in an earlier reference.
 
 [Website](https://jinjia1995.github.io/full-cusp-surface/) · [Theorem and illustration](https://jinjia1995.github.io/full-cusp-surface/#theorem) · [Copy a citation](https://jinjia1995.github.io/full-cusp-surface/#citation)
 
 **[Current guide to Theorem 1.1](../FORMALIZATION.md)** · **[Current verification instructions](../README.md#verification)**
 
-The current guide explains how the classical solution is followed after the first singular time. The checker also handles Finder metadata on macOS. These updates leave the PDF and Lean sources unchanged. The links below preserve each revision as it appeared.
+The current guide explains how the classical solution is followed after the first singular time. The checker also handles Finder metadata on macOS.
+
+## 21 December 2026
+
+**Preprint, 255 pages.** [PDF](https://github.com/JinJia1995/full-cusp-surface/blob/8ecb68d6ded9f8b7d1577c94496cd25f44153630/paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf) · [Theorem 1.1 in Lean](https://github.com/JinJia1995/full-cusp-surface/blob/8ecb68d6ded9f8b7d1577c94496cd25f44153630/lean/full_cusp/modules/FullCuspPaperMain.lean) · [Paper and Lean at this revision](https://github.com/JinJia1995/full-cusp-surface/blob/8ecb68d6ded9f8b7d1577c94496cd25f44153630/FORMALIZATION.md) · [Source tree](https://github.com/JinJia1995/full-cusp-surface/tree/8ecb68d6ded9f8b7d1577c94496cd25f44153630)
+
+The PDF keywords now begin with *cusp formation* and *full cusp surface*. All 255 pages, internal links and Lean sources are identical to those of 20 December.
+
+[BibTeX](Jia-Luo-2026.bib) · [RIS](Jia-Luo-2026.ris) · [CFF](../CITATION.cff) · [Website source](../website)
+
+The SHA-256 digest of the PDF is `f67e44f60d234a3aaba0501c6805ba8df51b75db1fbbda23ce1e40b7ae976764`.
 
 ## 20 December 2026
 
