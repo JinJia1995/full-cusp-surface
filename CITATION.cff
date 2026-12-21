@@ -10,7 +10,6 @@ authors:
 repository-code: "https://github.com/JinJia1995/full-cusp-surface"
 url: "https://jinjia1995.github.io/full-cusp-surface/"
 keywords:
-  - shock formation
   - cusp formation
   - first-order hyperbolic systems
   - genuine nonlinearity
@@ -30,4 +29,4 @@ preferred-citation:
       given-names: Tao
   year: 2026
   notes: "Preprint"
-  url: "https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf"
+  url: "https://github.com/JinJia1995/full-cusp-surface/blob/8ecb68d6ded9f8b7d1577c94496cd25f44153630/paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf"

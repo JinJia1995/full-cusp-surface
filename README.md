@@ -3,7 +3,7 @@
 **Jin Jia** · School of Mathematics, Hunan University · <jiajin2023@hnu.edu.cn>  
 **Tao Luo** · Department of Mathematics, City University of Hong Kong · <taoluo@cityu.edu.hk>
 
-This paper studies shock formation near a plane simple wave in three-dimensional symmetrizable first-order hyperbolic systems. The first cusps can form simultaneously at many transverse positions. At each fixed transverse position, Theorem 1.1 follows the same classical solution up to the cusp on the corresponding longitudinal line. This includes lines that reach contact after the first singular time. The characteristic family may have intermediate speed.
+This paper studies cusp formation near a plane simple wave in three-dimensional symmetrizable first-order hyperbolic systems. The first cusps can form simultaneously at many transverse positions. At each fixed transverse position, Theorem 1.1 follows the same classical solution up to the cusp on the corresponding longitudinal line. This includes lines that reach contact after the first singular time. The characteristic family may have intermediate speed.
 
 **[Paper website](https://jinjia1995.github.io/full-cusp-surface/)** · **[Paper (PDF)](paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf)** · [Main ideas](summary%20of%20main%20ideas.markdown) · [Interactive animation](https://jinjia1995.github.io/full-cusp-surface/#cantor-figure) · [Citation](#citation) · [中文导读](https://jinjia1995.github.io/full-cusp-surface/zh.html)
 
@@ -142,7 +142,7 @@ Jin Jia and Tao Luo. *Formation of the Full Cusp Surface for a Simple, Genuinely
 
 [Copy citation](https://jinjia1995.github.io/full-cusp-surface/#citation) · [BibTeX](paper/Jia-Luo-2026.bib) · [RIS](paper/Jia-Luo-2026.ris) · [CFF](CITATION.cff) · [Manuscript versions](paper/README.md)
 
-The [archived PDF](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf) and the [Lean proof of this version](https://github.com/JinJia1995/full-cusp-surface/blob/96e6b35527c33067c8cb0b96d2e5931df4d0764d/lean/full_cusp/modules/FullCuspPaperMain.lean#L86) share a fixed revision. The PDF at the top of this page follows the current manuscript.
+The [archived PDF](https://github.com/JinJia1995/full-cusp-surface/blob/8ecb68d6ded9f8b7d1577c94496cd25f44153630/paper/Formation_of_the_Full_Cusp_Surface_for_a_Simple_Genuinely_Nonlinear_Characteristic_Family_near_Plane_Symmetry.pdf) and the [Lean proof of this version](https://github.com/JinJia1995/full-cusp-surface/blob/8ecb68d6ded9f8b7d1577c94496cd25f44153630/lean/full_cusp/modules/FullCuspPaperMain.lean#L86) share a fixed revision. The PDF at the top of this page follows the current manuscript.
 
 ## Verification
 
