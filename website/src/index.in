@@ -17,7 +17,7 @@
 @@icons@@
 <a href="#main" class="skip">Skip to paper</a>
 <header id="top"><div class="wrap masthead">
-<a href="#top" class="wordmark"><img width="42" height="40" alt="" src="mark.svg">Shock Formation</a>
+<a href="#top" class="wordmark"><img width="42" height="40" alt="" src="mark.svg">Cusp Formation</a>
 <nav aria-label="On this page"><a href="#abstract">Abstract</a><a href="#theorem">Theorem</a><a href="#method">Method</a><a href="#applications">Applications</a><a href="#citation">Citation</a></nav>
 <div class="extras">@@review@@<a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></div>
 </div></header>
@@ -47,11 +47,11 @@
     <h2>Abstract</h2>
     @@abstract@@
     <p class="subjects"><b>Keywords</b> &nbsp; @@topics@@</p>
-    <p class="subjects classification"><b>MSC 2020</b> <span>35L67</span> &nbsp; Shocks and singularities for hyperbolic equations</p>
+    <p class="subjects classification"><b>MSC 2020</b> <span>35L67</span></p>
    </section>
    <section id="theorem">
     <h2>The full cusp surface</h2>
-    <p class="topicline">Shock formation in general first-order hyperbolic systems</p>
+    <p class="topicline">Cusp formation in general first-order hyperbolic systems</p>
     <p>When and where does a compressive wave first lose regularity? In three dimensions, cusp formation can occur at different times on different longitudinal lines. If the solution is still regular on one of these lines at the first singular time, when and where will the same compression produce a cusp there?</p>
     <p>For a simple, genuinely nonlinear family of a symmetrizable system near a plane simple wave, Theorem 1.1 answers both questions. The contact time is a function of the transverse position. Every minimizer gives a first singular point. The full graph of contacts lies on the boundary of the same maximal classical development.</p>
     <div class="contact-figure" role="group" aria-label="Illustrations of first contact">

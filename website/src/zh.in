@@ -8,9 +8,9 @@
 </head>
 <body>
 @@icons@@
-<header id="top"><div class="wrap masthead"><a class="wordmark" href="./"><img width="42" height="40" alt="" src="mark.svg">激波形成</a><div class="extras">@@review@@<a href="./" hreflang="en">English</a></div></div></header>
+<header id="top"><div class="wrap masthead"><a class="wordmark" href="./"><img width="42" height="40" alt="" src="mark.svg">尖点形成</a><div class="extras">@@review@@<a href="./" hreflang="en">English</a></div></div></header>
 <main class="wrap zh">
- <h1><span>一般一阶双曲系统的</span><span>激波形成与完整 cusp 曲面</span></h1>
+ <h1><span>一般一阶双曲系统中</span><span>完整尖点曲面的形成</span></h1>
  <p class="paper-title" lang="en">@@title@@</p><p>Jin Jia · 湖南大学　 Tao Luo · 香港城市大学</p>
  <div class="actions"><a class="btn primary" href="./#theorem">主定理与图示</a><a class="btn" href="paper.pdf" download="@@file@@">下载英文 PDF</a><a class="btn" href="./#citation">引用论文</a></div>
  <h2>首次奇异之后，哪些点还会形成尖点？</h2>

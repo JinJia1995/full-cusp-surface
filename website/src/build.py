@@ -47,20 +47,20 @@ if citation_url not in (out/'CITATION.cff').read_text().split('preferred-citatio
 summary=repo+'/blob/main/summary%20of%20main%20ideas.markdown'
 def link(rel,h):return '<link rel="'+rel+'" href="'+esc(h)+'">'
 def meta(n,v,k='name'):return '<meta '+k+'="'+n+'" content="'+esc(str(v))+'">'
-desc='Shock formation and cusp formation in symmetrizable first-order hyperbolic systems near plane symmetry, including intermediate families and slow magnetosonic waves in ideal MHD.'
-topics = ['shock formation', 'cusp formation', 'first-order hyperbolic systems',
+desc='Cusp formation in symmetrizable first-order hyperbolic systems near plane symmetry, including intermediate families and slow magnetosonic waves in ideal MHD.'
+topics = ['cusp formation', 'full cusp surface', 'first-order hyperbolic systems',
           'geometric blowup', 'gradient blow-up', 'plane simple waves',
           'genuine nonlinearity', 'maximal classical development']
 keywords = topics + ['symmetrizable hyperbolic systems', 'amplitude coordinates',
                      'differential symmetrization', 'compressible Euler equations',
                      'ideal magnetohydrodynamics', 'slow magnetosonic waves',
                      'nonlinear Maxwell equations', 'nonlinear elasticity']
-topics_zh = ['激波形成', '尖点形成', '一阶双曲系统', '几何爆破', '梯度爆破',
+topics_zh = ['尖点形成', '完整尖点曲面', '一阶双曲系统', '几何爆破', '梯度爆破',
              '平面简单波', '真正非线性', '最大经典发展']
-scTitle='Shock Formation and Cusp Formation in General First-Order Hyperbolic Systems'
+scTitle='Cusp Formation in General First-Order Hyperbolic Systems'
 def head(zh):
- t='一般一阶双曲系统的激波形成与完整 cusp 曲面' if zh else scTitle
- d='一般一阶双曲系统的激波形成与尖点形成。研究三维平面简单波在小扰动下形成的完整尖点曲面，应用包括理想磁流体的慢磁声波、非线性电磁波和弹性波。' if zh else desc
+ t='一般一阶双曲系统中完整尖点曲面的形成' if zh else scTitle
+ d='研究三维可对称化一阶双曲系统中的尖点形成。平面简单波受到小扰动后，不同横向位置可以同时或先后形成尖点，这些尖点组成一张完整曲面。应用包括可压缩 Euler 方程、理想磁流体、非线性电磁波和弹性波。' if zh else desc
  url=base+('zh.html' if zh else '')
  tags=['<title>'+esc(t)+'</title>',meta('description',d),meta('robots','index,follow' if public else 'noindex,nofollow,noarchive,nosnippet,noimageindex'),link('canonical',url),meta('author','Jin Jia, Tao Luo')]
  tags.append(meta('keywords', '，'.join(topics_zh) if zh else ', '.join(keywords)))
@@ -75,7 +75,7 @@ def head(zh):
  if not zh:
   tags.extend([meta(k,v) for k,v in [('citation_title',title),('citation_author','Jin Jia'),('citation_author_institution','Hunan University'),('citation_author','Tao Luo'),('citation_author_institution','City University of Hong Kong'),('citation_publication_date',year),('citation_language','en'),('citation_abstract_html_url',base),('citation_firstpage',1),('citation_lastpage',255),('citation_pdf_url',base+'paper.pdf'),('citation_keywords','; '.join(keywords)),('DC.subject','MSC 2020: 35L67'),('DC.type','Text'),('DC.title',title),('DC.creator','Jin Jia'),('DC.creator','Tao Luo'),('DC.date',year)]])
   tags+= [link('alternate',base+'paper.pdf').replace('rel="alternate"','rel="alternate" type="application/pdf"'),link('alternate',base+'Jia-Luo-2026.bib').replace('rel="alternate"','rel="alternate" type="application/x-bibtex"')]
-  schema={'@context':'https://schema.org','@type':'ScholarlyArticle','name':title,'headline':title,'author':[{'@type':'Person','name':f+' '+l,'givenName':f,'familyName':l,'affiliation':{'@type':'CollegeOrUniversity','name':u}} for f,l,u in [('Jin','Jia','Hunan University'),('Tao','Luo','City University of Hong Kong')]],'dateCreated':'2026','url':base,'mainEntityOfPage':base,'creativeWorkStatus':'Preprint','inLanguage':'en','keywords':keywords,'description':d,'version':short,'encoding':{'@type':'MediaObject','encodingFormat':'application/pdf','contentUrl':base+'paper.pdf'},'isAccessibleForFree':public,'pagination':'1–255','about':{'@type':'DefinedTerm','name':'Shocks and singularities for hyperbolic equations','termCode':'35L67','inDefinedTermSet':'Mathematics Subject Classification 2020'},'isRelatedTo':{'@type':'SoftwareSourceCode','codeRepository':repo,'programmingLanguage':'Lean 4'}}
+  schema={'@context':'https://schema.org','@type':'ScholarlyArticle','name':title,'headline':title,'author':[{'@type':'Person','name':f+' '+l,'givenName':f,'familyName':l,'affiliation':{'@type':'CollegeOrUniversity','name':u}} for f,l,u in [('Jin','Jia','Hunan University'),('Tao','Luo','City University of Hong Kong')]],'dateCreated':'2026','url':base,'mainEntityOfPage':base,'creativeWorkStatus':'Preprint','inLanguage':'en','keywords':keywords,'description':d,'version':short,'encoding':{'@type':'MediaObject','encodingFormat':'application/pdf','contentUrl':base+'paper.pdf'},'isAccessibleForFree':public,'pagination':'1–255','about':{'@type':'DefinedTerm','termCode':'35L67','inDefinedTermSet':'Mathematics Subject Classification 2020'},'isRelatedTo':{'@type':'SoftwareSourceCode','codeRepository':repo,'programmingLanguage':'Lean 4'}}
   if public:schema.update(datePublished=year, image=base+'Cantor_First_Contact.png')
   if arxiv_id:
    tags.extend([meta('citation_arxiv_id',arxiv_id),meta('DC.identifier',citation_url)])
