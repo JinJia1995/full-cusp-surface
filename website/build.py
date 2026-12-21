@@ -15,8 +15,8 @@ ROOT = SITE.parent
 PAGES_URL = "https://jinjia1995.github.io/full-cusp-surface/"
 PAPER = ROOT / "paper"
 # The displayed manuscript stays pinned even if its preferred citation changes.
-PDF_REVISION = "96e6b35527c33067c8cb0b96d2e5931df4d0764d"
-PDF_SHA256 = "18894877cce639e595427b9f8ed34d7d67cb0c1c24a3f7f160a3f2b5bbbfdf11"
+PDF_REVISION = "8ecb68d6ded9f8b7d1577c94496cd25f44153630"
+PDF_SHA256 = "f67e44f60d234a3aaba0501c6805ba8df51b75db1fbbda23ce1e40b7ae976764"
 REPOSITORY = "https://github.com/JinJia1995/full-cusp-surface"
 BIB = "Jia-Luo-2026.bib"
 RIS = "Jia-Luo-2026.ris"
