@@ -136,6 +136,12 @@ At fixed physical position, a longitudinal derivative costs a factor $`1/J`$. To
 | Where is the Cauchy theory proved? | [Three-dimensional local existence](lean/native3/README.md) |
 | How does the first singular slice give the full surface? | [First-time atlas](lean/terminal_atlas/README.md), [coverage](lean/full_cusp/modules/FullCuspComplete.lean), [gluing](lean/full_cusp/modules/FullCuspGlue.lean) and [causal comparison](lean/full_cusp/modules/FullCuspMaximal.lean) |
 
+## Further application of the method
+
+The pressure coordinates and symmetric energy estimates developed here can be adapted to several interacting characteristic families. The supplementary manuscript [*Formation of four magnetosonic cusp surfaces from one Cauchy datum*](https://github.com/JinJia1995/full-cusp-surface/blob/a6b9e2093637ac6f0a4b2017c9c78e2f8d1f9d80/paper/MHD_Four_Cusp_Formation.pdf) uses this approach to show how the two fast and two slow magnetosonic families in three-dimensional ideal MHD form four distinct cusp surfaces in a single classical development.
+
+The [supplement and its Lean 4 formalization](https://github.com/JinJia1995/full-cusp-surface/tree/supplement-mhd-four-cusps) are maintained on a separate branch with [independent verification instructions](https://github.com/JinJia1995/full-cusp-surface/blob/a6b9e2093637ac6f0a4b2017c9c78e2f8d1f9d80/VERIFY.md).
+
 ## Citation
 
 Jin Jia and Tao Luo. *Formation of the Full Cusp Surface for a Simple, Genuinely Nonlinear Characteristic Family near Plane Symmetry.* Preprint, 2026.
