@@ -33,7 +33,7 @@
    <p class="wave-lead"><en>The main paper follows a single compressive family. Here one pressure pulse excites fast and slow waves in both directions. Despite their interaction, all four cusp surfaces lie on the boundary of the same classical development.</en><zh>主论文追踪一个特征族的压缩。这里，一个压强脉冲同时激发向左、向右传播的快、慢磁声波。尽管四族波相互作用，四张尖点曲面仍出现在同一个经典发展的边界上。</zh></p>
    <div class="actions">
     <a class="btn primary" href="#theorem"><svg aria-hidden="true"><use href="#book"/></svg><en>Read the theorem</en><zh>阅读形成定理</zh></a>
-    <a class="btn" href="#animation"><svg aria-hidden="true"><use href="#play"/></svg><en>Animation</en><zh>观看动画</zh> · 1:11</a>
+    <a class="btn" href="#animation"><svg aria-hidden="true"><use href="#play"/></svg><en>Animation</en><zh>观看动画</zh> · 0:48</a>
    </div>
   </div>
   <figure class="wave-plot">
@@ -228,22 +228,29 @@
  </div>
 
  <section class="wrap wave-film" id="animation" aria-labelledby="film-title">
-  <div class="eyebrow">03<b></b><en>Animation · Scalar model</en><zh>动画 · 标量模型</zh></div>
-  <h2 id="film-title"><en>From characteristics to a shock</en><zh>从特征线到激波</zh></h2>
-  <p><en>This animation illustrates one fast magnetosonic family using a local cubic model. The shock after contact belongs to the scalar model. The four-family theorem concerns cusp formation, not the evolution of MHD shocks.</en><zh>动画用局部三次模型示意单个快磁声族的压缩。接触之后的激波属于这个标量模型，并非完整 MHD 系统的数值模拟。四族形成定理研究的是尖点的形成，不涉及其后的激波演化。</zh></p>
-  <video id="movie" controls playsinline preload="none" width="1920" height="1080" aria-labelledby="film-title" aria-describedby="film-info" poster="mhd/MHD_Cusp_to_Shock_zh.png" src="mhd/MHD_Cusp_to_Shock_zh.mp4">
-   <a href="mhd/MHD_Cusp_to_Shock_zh.mp4"><en>Download the video</en><zh>下载视频</zh></a>
-  </video>
+  <div class="eyebrow">03<b></b><en>Animation · Four families</en><zh>动画 · 四族对照</zh></div>
+  <h2 id="film-title"><en>Where do the first cusps form?</en><zh>四族磁声波的首次奇异集</zh></h2>
+  <p id="film-legend"><en>In these schematic profiles, red marks the transverse positions where each family's formation time T<sub>i</sub>(y) attains its minimum. The final frame compares the four families at four different times.</en><zh>动画选用四个示意性的形成时间函数。对每一族 i，红色标出 T<sub>i</sub>(y) 取到最小值的横向位置。最后一帧并列展示四族各自首次形成尖点的时刻，并不是同一个时间切片。</zh></p>
+  <div class="wave-player">
+   <video id="movie" controls playsinline preload="none" width="1600" height="1000" aria-labelledby="film-title" aria-describedby="film-legend film-info film-note" poster="mhd/MHD_Four_Onset_Sets.png" src="mhd/MHD_Four_Onset_Sets.mp4">
+    <a href="mhd/MHD_Four_Onset_Sets.mp4"><en>Download the video</en><zh>下载视频</zh></a>
+   </video>
+   <div class="wave-chapters" role="group" aria-label="<en>Play a chapter</en><zh>选择章节播放</zh>" hidden>
+    <button type="button" data-start="0"><span>00:00.0</span><b><en>Common initial slice</en><zh>共同初值面</zh></b></button>
+    <button type="button" data-start="3.8"><span>00:03.8</span><b>7 · <en>Right fast</en><zh>右行快波</zh></b><small><en>Three isolated points</en><zh>三个孤立点</zh></small></button>
+    <button type="button" data-start="12.2"><span>00:12.2</span><b>5 · <en>Right slow</en><zh>右行慢波</zh></b><small><en>One isolated point</en><zh>单个孤立点</zh></small></button>
+    <button type="button" data-start="18.6"><span>00:18.6</span><b>3 · <en>Left slow</en><zh>左行慢波</zh></b><small><en>Interval and Cantor set on a slice</en><zh>截面上的闭区间与康托集</zh></small></button>
+    <button type="button" data-start="28.8"><span>00:28.8</span><b>1 · <en>Left fast</en><zh>左行快波</zh></b><small><en>The entire transverse torus</en><zh>整个横向环面</zh></small></button>
+    <button type="button" data-start="34"><span>00:34.0</span><b><en>Shared timeline</en><zh>共同时间轴</zh></b></button>
+    <button type="button" data-start="44"><span>00:44.0</span><b><en>Four onset sets</en><zh>四族首次奇异集对照</zh></b></button>
+   </div>
+  </div>
   <p id="chapter-loading" role="status" hidden><en>Loading the video to jump to this chapter…</en><zh>正在载入视频，以便跳转到所选章节…</zh></p>
-  <div class="wave-chapters" role="group" aria-label="<en>Play a chapter</en><zh>选择章节播放</zh>" hidden>
-   <button type="button" data-start="0"><span>00:00</span><en>Characteristics and the cusp</en><zh>特征线挤压与尖点</zh></button>
-   <button type="button" data-start="32"><span>00:32</span><en>A jump spreads across the wave</en><zh>波形曲面上的跳跃</zh></button>
-   <button type="button" data-start="51"><span>00:51</span><en>Two shocks meet at zero strength</en><zh>两片激波在零强度处相接</zh></button>
-  </div>
   <div class="wave-download">
-   <span id="film-info"><en>Chinese text · No audio · 1:11 · 1080p</en><zh>中文 · 无声 · 1 分 11 秒 · 1080p</zh></span>
-   <a href="mhd/MHD_Cusp_to_Shock_zh.mp4" download><svg aria-hidden="true"><use href="#download"/></svg><en>Download MP4</en><zh>下载 MP4</zh> · 39 MiB</a>
+   <span id="film-info"><en>English text · No audio · 48 seconds</en><zh>英文画面 · 无声 · 48 秒</zh> · 1600 × 1000</span>
+   <a href="mhd/MHD_Four_Onset_Sets.mp4" download><svg aria-hidden="true"><use href="#download"/></svg><en>Download MP4</en><zh>下载 MP4</zh></a>
   </div>
+  <p id="film-note"><en>For the left slow wave, the example takes the union of a closed interval and a Cantor set in y₁, then its product with a closed interval in y₂. Only a finite stage of the Cantor construction is shown. The theorem does not assert that prescribed onset sets can be realized by MHD initial data.</en><zh>左行慢波的例子在 y₁ 方向取一个闭区间与康托集的并，再与 y₂ 方向的一个闭区间作直积。图中只画出康托集构造的有限阶段。定理并未断言可以选取 MHD 初值来实现预先指定的首次奇异集。</zh></p>
  </section>
 </main>
 <footer class="wrap">

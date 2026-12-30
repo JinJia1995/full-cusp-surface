@@ -95,9 +95,9 @@
    <p>Can a single pressure pulse produce four cusp surfaces? A separate study adapts the pressure coordinates and symmetric energy estimates developed here to interacting fast and slow magnetosonic waves in ideal MHD.</p>
    <div class="mhd-links"><a href="mhd.html">Explore the four-cusp result →</a><a href="mhd.html#animation">Watch the animation</a></div>
   </div>
-  <a class="mhd-poster" href="mhd.html#animation" aria-label="From characteristics to a shock: a scalar model, 1 minute 11 seconds">
-   <img loading="lazy" decoding="async" src="mhd/MHD_Cusp_to_Shock_zh.png" width="1280" height="720" alt="">
-   <span><svg aria-hidden="true"><use href="#play"/></svg>1:11</span>
+  <a class="mhd-poster" href="mhd.html#animation" aria-label="Watch the four families reach their first cusps, 48 seconds">
+   <img loading="lazy" decoding="async" src="mhd/MHD_Four_Onset_Sets.png" width="1600" height="1000" alt="">
+   <span><svg aria-hidden="true"><use href="#play"/></svg>0:48</span>
   </a>
  </section>
 </section>

@@ -26,11 +26,11 @@ RIS = "Jia-Luo-2026.ris"
 
 # Separate Git history. Only these three assets are included in the site,
 # never in the main paper directory, reader or citation metadata.
-MHD_REVISION = "d0669137db139dda33755186df815c94eb11acf4"
+MHD_REVISION = "628752f1137cacbeef593e0134d8d03ab5edaf75"
 MHD_FILES = {
     "paper/MHD_Four_Cusp_Formation.pdf": "408c65a9c62a4388f1bfdf4a45763867c6077fb7b20f5cae2685e8dd1b700975",
-    "docs/animations/MHD_Cusp_to_Shock_zh.mp4": "33b944dfdb315132d5b44d0ae3ac5c8947a97fc26dca84e65647279c0599c551",
-    "docs/animations/MHD_Cusp_to_Shock_zh.png": "c9e7970613c597dadeb9b79c8698097f4a8f86c64938d96c72253548e86000a4",
+    "docs/animations/MHD_Four_Onset_Sets.mp4": "54b2d263d63d2e373d173f2cbd0b78f7e45e9e430d66f8ed208a280357f158b4",
+    "docs/animations/MHD_Four_Onset_Sets.png": "37b50ff3d3d97d428732387053a4db919fa084e29aae20b4b9d97a45cc436526",
 }
 
 

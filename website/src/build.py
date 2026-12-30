@@ -90,8 +90,8 @@ def supplement(zh, review):
     name, alternate = ('mhd-zh.html', 'mhd.html') if zh else ('mhd.html', 'mhd-zh.html')
     title = ('从单族到四族：三维理想磁流体中的尖点形成' if zh else
              'From one family to four: magnetosonic cusp formation in ideal MHD')
-    description = ('补充应用：一组初值在同一个最大经典发展上形成四张磁声尖点曲面。定义、形成定理与单族标量模型动画。' if zh else
-                   'A supplementary application of the full cusp surface method. Definitions, the four-family MHD theorem and an animation of a scalar model.')
+    description = ('补充应用：一组初值在同一个最大经典发展上形成四张磁声尖点曲面。定义、形成定理与四族首次奇异集示意动画。' if zh else
+                   'An application of the full cusp surface method to four magnetosonic families, with the formation theorem and an animation illustrating their first cusp sets.')
     tags = ['<title>' + esc(title) + '</title>', link('canonical', base + name),
             meta('description', description),
             meta('robots', 'index,follow' if public else 'noindex,nofollow,noarchive,nosnippet,noimageindex')]
@@ -100,7 +100,10 @@ def supplement(zh, review):
     if public:
         for key, value in [('type', 'article'), ('title', title), ('url', base + name),
                            ('description', description), ('locale', 'zh_CN' if zh else 'en_US'),
-                           ('image', base + 'mhd/MHD_Cusp_to_Shock_zh.png')]:
+                           ('image', base + 'mhd/MHD_Four_Onset_Sets.png'),
+                           ('image:width', 1600), ('image:height', 1000),
+                           ('image:alt', '四族磁声波的首次奇异集示意图' if zh else
+                            'Schematic comparison of the first cusp sets of the four magnetosonic families')]:
             tags.append(meta('og:' + key, value, 'property'))
     parts = dict(lang=lang, other=other, alternate=alternate, home='zh.html' if zh else './',
                  head='\n'.join(tags), icons=(s/'icons.html').read_text(), review=review, repo=repo)

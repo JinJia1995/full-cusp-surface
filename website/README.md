@@ -14,7 +14,7 @@ The [English](https://jinjia1995.github.io/full-cusp-surface/mhd.html) and [Chin
 
 The [build script](build.py) takes the supplement's PDF, poster and MP4 from a fixed commit on the [separate MHD branch](https://github.com/JinJia1995/full-cusp-surface/tree/supplement-mhd-four-cusps). It uses the local Git objects when available; a shallow checkout downloads the pinned assets from GitHub. Each SHA-256 digest must match before the files enter the generated site's `mhd/` directory. To preview offline without these Git objects, pass `--mhd-source /path/to/supplement` pointing at an extracted copy of the pinned revision. To update these assets, review the new revision and update the pin and digests together.
 
-The animation illustrates a local scalar model, not a post-cusp continuation theorem for MHD. Its chapter jumps use the original video timeline. The main article's PDF, reader, Cantor animation and citation files remain independent.
+The [48-second animation](https://jinjia1995.github.io/full-cusp-surface/mhd.html#animation) compares the transverse positions where each of the four magnetosonic families first forms cusps. Its seven chapters use illustrative formation-time functions; the theorem does not prescribe the shapes of their minimum sets. The main article's PDF, reader, Cantor animation and citation files remain independent.
 
 ## Local preview
 

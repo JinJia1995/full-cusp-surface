@@ -35,9 +35,9 @@
    <p>一个压强脉冲能否形成四张尖点曲面？补充论文将本文的压强坐标和对称能量估计用于三维理想磁流体中相互作用的快、慢磁声波。</p>
    <div class="mhd-links"><a href="mhd-zh.html">阅读四族形成定理 →</a><a href="mhd-zh.html#animation">观看动画</a></div>
   </div>
-  <a class="mhd-poster" href="mhd-zh.html#animation" aria-label="从特征线到激波：标量模型动画，1 分 11 秒">
-   <img loading="lazy" decoding="async" src="mhd/MHD_Cusp_to_Shock_zh.png" width="1280" height="720" alt="">
-   <span><svg aria-hidden="true"><use href="#play"/></svg>1:11</span>
+  <a class="mhd-poster" href="mhd-zh.html#animation" aria-label="观看四族磁声波的首次奇异集示意动画，48 秒">
+   <img loading="lazy" decoding="async" src="mhd/MHD_Four_Onset_Sets.png" width="1600" height="1000" alt="">
+   <span><svg aria-hidden="true"><use href="#play"/></svg>0:48</span>
   </a>
  </section>
  <p><a href="./#cantor-figure">康托集动画</a>　<a href="./#abstract">英文摘要</a>　<a href="./#method">证明思路</a>　<a href="./#citation">BibTeX 与引用下载</a>　<a href="./#resources">GitHub 与 Lean 4 形式化</a></p>

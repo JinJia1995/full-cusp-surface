@@ -49,13 +49,17 @@
 .wave-order li:nth-child(2) b,.wave-order li:nth-child(3) b{color:var(--slow)}
 .wave-order li+li::before{content:"→";font:1.55rem/1 var(--sans);position:absolute;left:-.3rem;top:1.16rem;transform:translate(-50%,-50%);color:#6f82a7}
 
-.wave-film{max-width:62rem;padding:clamp(3rem,5vw,5rem) 0}
+.wave-film{max-width:80rem;padding:clamp(3rem,5vw,5rem) 0}
 .wave-film p{font:1.12rem/1.7 var(--serif);max-width:46rem;color:#34425a}
-.wave-film video{display:block;background:#081828;width:100%;aspect-ratio:16/9;height:auto;margin:1.8rem auto 0;border-radius:.55rem}
-.wave-chapters:not([hidden]){display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.9rem}
-.wave-chapters button{text-align:left;display:flex;flex-direction:column;gap:.28rem;border-top:3px solid var(--rule);padding:.74rem .6rem;font-size:.985rem}
-.wave-chapters button:hover,.wave-chapters [aria-current]{border-color:var(--blue);color:var(--blue);background:var(--light)}
-.wave-chapters span{font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}
+.wave-player{display:flex;gap:1.5rem;margin:1.8rem 0 0}
+.wave-film video{display:block;align-self:center;min-width:0;width:100%;aspect-ratio:8/5;height:auto;border:1px solid var(--rule);border-radius:.55rem;background:white}
+.wave-film video:fullscreen{border:none;border-radius:0;background:black}
+.wave-chapters:not([hidden]){display:grid;flex:0 0 18.5rem;grid-auto-rows:1fr}
+.wave-chapters button{display:grid;grid-template-columns:4.25rem minmax(0,1fr);align-content:center;gap:.12rem .5rem;text-align:left;border-top:1px solid var(--rule);border-left:3px solid transparent;padding:.45rem .55rem;line-height:1.35;min-height:2.9rem}
+.wave-chapters button:hover,.wave-chapters [aria-current]{border-left-color:var(--blue);color:var(--blue);background:var(--light)}
+.wave-chapters span{grid-row:1/3;align-self:center;color:var(--blue);font-size:.92rem;font-variant-numeric:tabular-nums}
+.wave-chapters small{font-size:.9rem;color:var(--muted)}
+.wave-film #film-note{margin-top:1.35rem;max-width:55rem;color:var(--muted);font:1rem/1.65 var(--sans)}
 .wave-download{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1rem;border-top:1px solid var(--rule);margin-top:.9rem;padding-top:1.15rem;font-size:.95rem;color:var(--muted)}
 .wave-download a{display:inline-flex;align-items:center;gap:.35rem}
 .mhd footer{display:flex;border-top:1px solid var(--rule);gap:1rem;flex-wrap:wrap;padding:1.8rem 0 2.4rem}
@@ -70,6 +74,10 @@
  .wave-reading{gap:6%}
  .wave-intro .btn{padding:.8rem .82rem;font-size:.925rem}
  .wave-intro .actions{gap:.62rem}
+ .wave-player{display:block}
+ .wave-chapters:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1rem;margin-top:.85rem}
+ .wave-chapters button:first-child{grid-column:1/-1}
+ .wave-download{margin-top:0}
 }
 @media(max-width:815px){
  .wave-intro{display:block;max-width:38rem;padding-block:2rem 2.5rem}
@@ -82,10 +90,10 @@
  .wave-text h2,.wave-film h2{font-size:clamp(1.85rem,5.65vw,2.5rem)}
  .wave-film{max-width:41rem}
  .wave-film p,.wave-lead{font-size:1.05rem}
- .wave-chapters:not([hidden]){grid-template-columns:1fr;gap:0}
- .wave-chapters button{flex-direction:row;padding:.8rem .6rem;gap:1rem;border-top:1px solid var(--rule);border-left:3px solid transparent}
- .wave-chapters button:hover,.wave-chapters [aria-current]{border-color:var(--rule);border-left-color:var(--blue)}
- .wave-download{margin-top:0}
+}
+@media(max-width:710px){
+ .wave-chapters:not([hidden]){grid-template-columns:1fr;grid-auto-rows:auto}
+ .wave-chapters button{padding-block:.58rem}
 }
 @media(max-width:540px){
  .wave-intro .btn{font-size:.9rem;padding-inline:.7rem;gap:.4rem;min-height:2.8rem}
@@ -98,7 +106,8 @@
  .wave-order li{font-size:.83rem}
  .wave-order b{font-size:1.9rem}
  .wave-order li+li::before{left:-.175rem;top:.96rem;font-size:1.12rem}
- .wave-chapters button{font-size:.93rem}
+ .wave-chapters button{grid-template-columns:3.95rem minmax(0,1fr);font-size:.95rem;padding-inline:.4rem}
+ .wave-chapters span,.wave-chapters small{font-size:.86rem}
 }
 @media(max-width:390px){
  .wave-intro .btn svg{display:none}
