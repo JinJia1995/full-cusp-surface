@@ -2,7 +2,7 @@
 
 # Formation of four magnetosonic cusp surfaces from one Cauchy datum
 
-[English manuscript (PDF)](paper/MHD_Four_Cusp_Formation.pdf) · [TeX source](paper/MHD_Four_Cusp_Formation.tex) · [Lean statements](audit/FormationStatement.lean) · [Verification](VERIFY.md) · [Animation (中文)](#animation-from-characteristics-to-a-shock) · [Download this supplement](https://github.com/JinJia1995/full-cusp-surface/archive/refs/heads/supplement-mhd-four-cusps.zip)
+[English manuscript (PDF)](paper/MHD_Four_Cusp_Formation.pdf) · [TeX source](paper/MHD_Four_Cusp_Formation.tex) · [Lean statements](audit/FormationStatement.lean) · [Verification](VERIFY.md) · [Animation](#animation-first-cusp-sets) · [Download this supplement](https://github.com/JinJia1995/full-cusp-surface/archive/refs/heads/supplement-mhd-four-cusps.zip)
 
 The starting point is the method of Jin Jia and Tao Luo in [*Formation of the Full Cusp Surface for a Simple, Genuinely Nonlinear Characteristic Family near Plane Symmetry*](https://github.com/JinJia1995/full-cusp-surface/tree/main#guide-to-the-proof). The main paper follows one characteristic family to its full cusp surface, including transverse positions that reach contact after the first singular time.
 
@@ -27,15 +27,15 @@ The numbering below refers to **this supplement**. Start with [the expanded stat
 | How are the physical asymptotics read from the pressure chart? | [`charts_example`](MHDFourCusp/GeneralFormationCharts.lean#L66) · [sharp limits](MHDFourCusp/GeneralPhysicalImpact.lean#L42) |
 | Can the order of the four surfaces change? | [Prescribed orders, §7](audit/OrderStatement.lean#L70) · [Magnetic field, §8](audit/FieldStatement.lean#L92) · [One pressure bump, §9](audit/PeakStatement.lean#L69) |
 
-## Animation: from characteristics to a shock
+## Animation: first cusp sets
 
-**[从特征线到激波 · 三维快磁声波的局部几何](docs/animations/MHD_Cusp_to_Shock_zh.mp4)** · [Download MP4](https://raw.githubusercontent.com/JinJia1995/full-cusp-surface/supplement-mhd-four-cusps/docs/animations/MHD_Cusp_to_Shock_zh.mp4) · Chinese captions, no audio · 1:11 · 1080p
+**[First cusp sets for four magnetosonic families](https://jinjia1995.github.io/full-cusp-surface/mhd.html#animation)** · [Download MP4](https://raw.githubusercontent.com/JinJia1995/full-cusp-surface/supplement-mhd-four-cusps/docs/animations/MHD_Four_Onset_Sets.mp4) · English text, no audio · 0:48 · 1600 × 1000
 
-This local scalar model illustrates the geometry of one fast magnetosonic family. The three chapters show characteristics compressing into a cube-root cusp (0:00), a jump spreading across the wave surface (0:32), and two shock patches meeting at a point of zero jump (0:51).
+Red marks the transverse positions where each family's formation time reaches its minimum. The animation follows each family separately, puts the four on a common timeline at 0:34, then compares their first cusp sets at 0:44. The four panels show four different times.
 
-[![A frame at 0:42. The red band shows the jump between the two sides of the wave, with a normal profile and the breaking-time curve on the right.](docs/animations/MHD_Cusp_to_Shock_zh.png)](https://raw.githubusercontent.com/JinJia1995/full-cusp-surface/supplement-mhd-four-cusps/docs/animations/MHD_Cusp_to_Shock_zh.mp4)
+[![Three isolated points for the right fast wave, one for the right slow wave, a product involving a Cantor set for the left slow wave, and the whole torus for the left fast wave.](docs/animations/MHD_Four_Onset_Sets.png)](https://jinjia1995.github.io/full-cusp-surface/mhd.html#animation)
 
-The manuscript proves cusp formation. The subsequent shock evolution shown here belongs to the scalar model, not to a numerical simulation or a post-cusp continuation theorem for the full MHD system.
+These are illustrative formation-time functions. The theorem identifies the first cusps of a family from its minima; it does not assert that arbitrary prescribed onset sets can be realized by MHD initial data.
 
 ## Relation to the main repository
 
