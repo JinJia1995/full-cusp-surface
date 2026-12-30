@@ -1,0 +1,48 @@
+import MHDFourCusp.ProjectedLowerVolumeOnReady
+import MHDFourCusp.PrefixProjectedCosts
+import MHDFourCusp.PrefixLowerClock
+import MHDFourCusp.FullCoefficientsTame
+import MHDFourCusp.PressureClosingCombined
+import MHDFourCusp.PrefixRecoveryInverse
+import MHDFourCusp.RecoveryFineInsertion
+import MHDFourCusp.PrefixSupOnReady
+import MHDFourCusp.ValueAmplitudeTest
+import MHDFourCusp.SourceSquareNoLabel
+import MHDFourCusp.GeometryUnitsIdentity
+import MHDFourCusp.PressureClockTenth
+import MHDFourCusp.PressureTenthGain
+import MHDFourCusp.GeoAmplitudeBounds
+import MHDFourCusp.PressureThreeGain
+import MHDFourCusp.PressureFirstScaled
+import MHDFourCusp.PressureGeoFormScaled
+import MHDFourCusp.PressureValueTwoPoint
+import MHDFourCusp.RecoveryActualUnits
+import MHDFourCusp.RecoveryUnitWeight
+import MHDFourCusp.RecoveryUnitSource
+import MHDFourCusp.PrefixSupFromClock
+import MHDFourCusp.PrefixShiftFromLow
+import MHDFourCusp.PrefixRecoveryGeometryUnits
+
+import MHDFourCusp.PressureUnitUpper
+import MHDFourCusp.PrefixUnitUpper
+import MHDFourCusp.PrefixLowerAmplitudeLocal
+import MHDFourCusp.PrefixEndSigns
+import MHDFourCusp.PressureIncreaseFromGain
+import MHDFourCusp.PrefixIncreasePlan
+import MHDFourCusp.PrefixTrialEstimateWithCollar
+import MHDFourCusp.HighCollarSpacing
+import MHDFourCusp.HighTrialCauchy
+import MHDFourCusp.HighCollarBuffer
+import MHDFourCusp.HighPlaneExterior
+import MHDFourCusp.HighCollarUniform
+import MHDFourCusp.HighCollarSlabData
+import MHDFourCusp.HighCollarCentered
+import MHDFourCusp.CollarScaledSystem
+import MHDFourCusp.CollarNativeLocal
+import MHDFourCusp.CollarNativeDataBudget
+
+/-! Verified prefix support chain. The individual developments in these
+imports were checked before integration. This target collects the
+physical lower-volume estimate, the separated recovery and price
+identities, and the clock machinery in a single pinned build. It constructs the original HighTrial.Increase given the ordinary exterior
+high-jet collar. It does not yet construct that collar or the later restart. -/

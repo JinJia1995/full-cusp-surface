@@ -1,0 +1,156 @@
+name = "mhdfourcusp"
+version = "0.1.0"
+defaultTargets = ["MHDFourCusp"]
+
+[[require]]
+name = "cuspformation"
+git = "https://github.com/JinJia1995/full-cusp-surface.git"
+rev = "14401d85e91b9ce4535b75480f4a692d3281dba5"
+
+[[lean_lib]]
+name = "MHDFourCusp"
+
+# The upstream package exposes only lean/base to Lake.
+# Register its later source trees from the same pinned checkout.
+
+[[lean_lib]]
+name = "CuspNative3"
+srcDir = ".lake/packages/cuspformation/lean/native3/modules"
+roots = [
+  "FriedrichsTimeExtension", "FriedrichsJointDerivative", "FriedrichsAverageL2",
+  "FriedrichsSmoothingPointwise", "FriedrichsCylinderShift", "FriedrichsCylinderCell",
+  "FriedrichsSigned", "FriedrichsDifferentiate", "FriedrichsRepoCell",
+  "FriedrichsLift", "FriedrichsSmoothingCylinder", "FriedrichsLpOperator",
+  "FriedrichsActualKernels", "FriedrichsFrozenRemainder", "FriedrichsPureSpatialRemainder",
+  "FriedrichsCylinderEmbedding", "FriedrichsFluxIntegral", "FriedrichsWholeCylinderInterpolation",
+  "FriedrichsCylinderInterpolation", "FriedrichsCylinderSection", "FriedrichsJetInterpolation",
+  "FriedrichsRemainderLp", "FriedrichsRemainderNorm", "FriedrichsCylinderRemainderValue",
+  "FriedrichsUniformRemainderPointwise", "FriedrichsSliceTransportLp", "FriedrichsPointwiseLipschitz",
+  "FriedrichsLpCoefficient", "FriedrichsPicardFixed", "FriedrichsApproximateRhs",
+  "FriedrichsApproximateGrowth", "FriedrichsIntegratedSource", "FriedrichsLocalLift",
+  "FriedrichsKernelJets", "FriedrichsRepoODE", "FriedrichsRepoJetIncrement",
+  "FriedrichsActualSourceValue", "FriedrichsSmoothedAllJets", "FriedrichsRepoSourceLp",
+  "FriedrichsRepoSourceFirstNorm", "FriedrichsSmoothJetCommute", "FriedrichsScale",
+  "FriedrichsScaledOperator", "FriedrichsSmoothedLow", "FriedrichsRepoActualLow",
+  "FriedrichsKernelJetIdentity", "FriedrichsRepoActualPositive", "FriedrichsRepoActualSourceFirst",
+  "FriedrichsAverageDifferences", "FriedrichsKernelConsistency", "FriedrichsTranslationFTC",
+  "FriedrichsActualCommutator", "FriedrichsActualConsistency", "FriedrichsRepoFirstJetConsistency",
+  "FriedrichsCoefficientOperator", "FriedrichsFrozenCompare", "FriedrichsRepoFrozenDefect",
+  "FriedrichsRepoUniformDefect", "FriedrichsRepoScaledDifference", "FriedrichsRepoPairResidual",
+  "FriedrichsRepoPrincipalJet", "FriedrichsRepoTransportSplit", "FriedrichsActualJetEvolution",
+  "FriedrichsRepoActualJets", "FriedrichsRepoJetBalance", "FriedrichsRepoBalancedDerivative",
+  "FriedrichsRemainderReal", "FriedrichsRepoResidualBound", "FriedrichsRepoBarrierInputs",
+  "FriedrichsRepoResidualSum", "FriedrichsKernelEval", "FriedrichsEnergyTime",
+  "FriedrichsUniformTaylor", "FriedrichsTimeMetric", "FriedrichsKernelUniform",
+  "FriedrichsRhsUniform", "FriedrichsRepoTimeBound", "FriedrichsPrincipalIntegral",
+  "FriedrichsCylinderFluxIntegral", "FriedrichsActualAdjoint", "FriedrichsActualFluxError",
+  "FriedrichsPrincipalEnergy", "FriedrichsActualPrincipalBound", "FriedrichsCoefficientSpatial",
+  "FriedrichsSummedEnergy", "FriedrichsRepoEnergyAssembly", "FriedrichsRepoActualSlope",
+  "FriedrichsPhysicalPrincipal", "FriedrichsPhysicalCoefficient", "FriedrichsSquaredComparison",
+  "FriedrichsDifferenceEnergy", "FriedrichsRepoPairSlope", "FriedrichsPhysicalLow",
+  "FriedrichsRepoPairRate", "FriedrichsRadiusLimitL2", "FriedrichsJetConvergence",
+  "FriedrichsJetUniformSup", "FriedrichsSmoothRepresentative", "FriedrichsJetJointContinuity",
+  "FriedrichsSpatialJetLimit", "FriedrichsCylinderLimitC1", "FriedrichsNativePropagation",
+  "FriedrichsNativeCoordinates", "FriedrichsExactPatch", "FriedrichsCompactDataJets",
+  "FriedrichsTruncatedData", "FriedrichsTruncationCore", "FriedrichsActualFinitePatch",
+  "FriedrichsNativeSlice", "FriedrichsStableEnergy", "FriedrichsRepoUniformEnvelope",
+  "FriedrichsRepoUniformSlope", "FriedrichsClippedPicard", "FriedrichsRepoClippedFlow",
+  "FriedrichsRepoEnergyPath", "FriedrichsRepoSixJets", "FriedrichsEnergyBarrier",
+  "FriedrichsSymmetricExit", "FriedrichsOpenEnergyBarrier", "FriedrichsCommonPrefix",
+  "FriedrichsRepoFamilyCommonTime", "FriedrichsRepoCommonTime", "FriedrichsRepoFixedL2Limit",
+  "FriedrichsRepoActualL2Limit", "FriedrichsRepoConsistentJets", "FriedrichsSqrtAffine",
+  "FriedrichsRepoUniformHighSlope", "FriedrichsRepoHighLow", "FriedrichsTwoSidedGronwall",
+  "FriedrichsRepoPersistHigh", "FriedrichsRepoFixedAllJets", "FriedrichsRepoAllJetLimits",
+  "FriedrichsPointwiseConsistency", "FriedrichsPointwiseJetConsistency", "FriedrichsTransportSup",
+  "FriedrichsRepoRhsSupLimit", "FriedrichsRepoPointwiseTime", "FriedrichsRepoLimitDerivatives",
+  "FriedrichsLimitClass", "FriedrichsCommuteTimeSpace", "FriedrichsSpatialTerms",
+  "FriedrichsSmoothBootstrap", "FriedrichsRepoFixedExactSmooth", "FriedrichsTruncationBound",
+  "FriedrichsTruncationLp", "FriedrichsRepoExactTruncationsUniform", "FriedrichsExactCompactRange",
+  "FriedrichsRepoPatchedCylinder", "FriedrichsPatchedSixEnergy", "FriedrichsNativeDensity",
+  "FriedrichsNativeInput", "FriedrichsNativeTimeShift", "FriedrichsTailContinuity",
+  "FriedrichsCutoffEnergyLimit", "FriedrichsCompactEnergyIntegral", "FriedrichsCylinderEnergyCutoff",
+  "FriedrichsCylinderDivergence", "FriedrichsCylinderEnergyContinuity", "FriedrichsEnergyCutoffFlux",
+  "FriedrichsJointQuotient", "FriedrichsExactJetBalance", "FriedrichsOneJetEnergy",
+  "FriedrichsExactCommuted", "FriedrichsExactJetCalculus", "FriedrichsExactCoefficient",
+  "FriedrichsStateCutoff", "FriedrichsStateExtension", "FriedrichsEuclideanForm",
+  "FriedrichsSymmetricExtension", "FriedrichsMetricBounds", "FriedrichsBoundedStateSystem",
+  "FriedrichsPatchedState", "FriedrichsCylinderStateRecovery", "FriedrichsFullLowJet",
+  "FriedrichsExactRemainderPointwise", "FriedrichsExactJetEnvelope", "FriedrichsExactSixContinuity",
+  "FriedrichsExtendExactTime", "FriedrichsRepoPatchedBounded", "FriedrichsMetricOperator",
+  "FriedrichsOriginalEnergy", "FriedrichsProfileCylinder", "FriedrichsNativeRegularStep",
+  "FriedrichsNativeStrongOrder",
+]
+
+[[lean_lib]]
+name = "CuspTerminalAtlas"
+srcDir = ".lake/packages/cuspformation/lean/terminal_atlas/modules"
+roots = [
+  "TerminalFiberJets", "TerminalFiberGraphJets", "TerminalPrefixJets",
+  "TerminalPrefixGraph", "TerminalPrefixSpatial", "TerminalSmoothJets",
+  "TerminalGraphActualFamily", "TerminalCompactness", "TerminalLimitZeros",
+  "TerminalJetFamilyCompact", "TerminalGradientTransfer", "TerminalExteriorJet",
+  "TerminalGraphClosure", "TerminalMovingGraph", "TerminalFullGradient",
+  "TerminalGraphActualLimit", "TerminalActualSubsequence", "TerminalFiniteClosedGraph",
+  "TerminalSingularSet", "TerminalSmoothImage", "TerminalLocalExclusion",
+  "TerminalCoreCoverage", "TerminalChartCoverage", "TerminalFiniteTranslations",
+  "TerminalExteriorCartesian", "TerminalReverseCartesian", "TerminalPeriodicGradient",
+  "TerminalPeriodicClassification", "TerminalUniformTrace", "TerminalActualClassification",
+  "TerminalClosedFiberLimit", "TerminalAllFirstPoints", "TerminalCubicExact",
+  "TerminalCubicInverse", "TerminalCubicMonotone", "TerminalExactProfile",
+  "TerminalPhysicalTrace", "TerminalExactLeftTrace", "TerminalThirdPosition",
+  "TerminalPolarization", "TerminalZeroGeometry", "TerminalClosedChartProfiles",
+  "TerminalAtlas", "TerminalExteriorComparison", "TerminalExteriorMaximal",
+  "TerminalExteriorPrefix", "TerminalExteriorHandoff", "TerminalNativeFiniteDevelopment",
+  "TerminalNativeStrongSobolev", "TerminalNativeStrongOrder", "TerminalNative3",
+  "TerminalNative3Projection", "TerminalAtlasAudit",
+]
+
+[[lean_lib]]
+name = "CuspFullSurface"
+srcDir = ".lake/packages/cuspformation/lean/full_cusp/modules"
+roots = [
+  "FullCuspAtlas", "FullCuspCurrent", "FullCuspMixed",
+  "FullCuspModel", "FullCuspMollify", "FullCuspRestartBounds",
+  "FullCuspRestartLimit", "FullCuspShear", "FullCuspUniform",
+  "FullCuspAnnulus", "FullCuspClock", "FullCuspFar",
+  "FullCuspGlue", "FullCuspLeaves", "FullCuspRestart",
+  "FullCuspStrong", "FullCuspCover", "FullCuspData",
+  "FullCuspMixedStrong", "FullCuspOverlap", "FullCuspBoundary",
+  "FullCuspPeriodic", "FullCuspProjection", "FullCuspStrip",
+  "FullCuspWindow", "FullCuspAssembly", "FullCuspBaseline",
+  "FullCuspCurveFTC", "FullCuspCutoffSpec", "FullCuspDistance",
+  "FullCuspLocalBox", "FullCuspLocalize", "FullCuspNative",
+  "FullCuspPastTrans", "FullCuspPatch", "FullCuspSolve",
+  "FullCuspVelocity", "FullCuspWeights", "FullCuspCurveLimit",
+  "FullCuspDini", "FullCuspFamily", "FullCuspGraphGlue",
+  "FullCuspIntrinsic", "FullCuspIntrinsicBoundary", "FullCuspLocalCompare",
+  "FullCuspLocalStart", "FullCuspMirror", "FullCuspSchur",
+  "FullCuspArcStep", "FullCuspBarrier", "FullCuspExterior",
+  "FullCuspIncomingSlope", "FullCuspPastUpper", "FullCuspProduce",
+  "FullCuspReduction", "FullCuspReflection", "FullCuspSine",
+  "FullCuspBudget", "FullCuspCutoff", "FullCuspDistanceReal",
+  "FullCuspJetCalc", "FullCuspLift", "FullCuspPastCompletion",
+  "FullCuspPastLower", "FullCuspTests", "FullCuspEnclosure",
+  "FullCuspEnvelope", "FullCuspEquations", "FullCuspMatches",
+  "FullCuspRaw", "FullCuspSelect", "FullCuspShape",
+  "FullCuspTransverse", "FullCuspFirst", "FullCuspNativeTransform",
+  "FullCuspSync", "FullCuspTouch", "FullCuspTrace",
+  "FullCuspBridge", "FullCuspComplete", "FullCuspPhysical",
+  "FullCuspRegular", "FullCuspSolution", "FullCuspAngles",
+  "FullCuspChoose", "FullCuspContact", "FullCuspGraphBound",
+  "FullCuspTube", "FullCuspCubic", "FullCuspGraphPlane",
+  "FullCuspIncoming", "FullCuspPeriodTop", "FullCuspSurfaceBound",
+  "FullCuspTaylor", "FullCuspGraph", "FullCuspLifespan",
+  "FullCuspRescale", "FullCuspUniformTrace", "FullCuspInputs",
+  "FullCuspJoint", "FullCuspScaled", "FullCuspFoliation",
+  "FullCuspRank", "FullCuspGradientBase", "FullCuspInverse",
+  "FullCuspMass", "FullCuspOutcome", "FullCuspOutside",
+  "FullCuspScaledRank", "FullCuspSurface", "FullCuspExteriorRestart",
+  "FullCuspFirstSlice", "FullCuspGradientEstimate", "FullCuspNative3",
+  "FullCuspOvershoot", "FullCuspProfiles", "FullCuspDetailed",
+  "FullCuspGradient", "FullCuspContinuation", "FullCuspSimple",
+  "FullCuspSharp", "FullCuspMaximal", "FullCuspRepresentative",
+  "FullCuspMain", "FullCuspCorollary", "FullCuspPaperTube",
+  "FullCuspPaperHolder", "FullCuspPaperApprox", "FullCuspPaperBranch",
+  "FullCuspPaperLabel", "FullCuspPaperMain",
+]
