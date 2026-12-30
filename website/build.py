@@ -1,4 +1,4 @@
-"""Build the paper website from this checkout. No network or publishing step."""
+"""Build the paper website, including the pinned MHD supplement. Never deploy."""
 import argparse
 import hashlib
 import json
@@ -7,8 +7,11 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
+from http.client import IncompleteRead
 from pathlib import Path
 from urllib.parse import urlsplit
+from urllib.request import urlopen
 
 SITE = Path(__file__).resolve().parent
 ROOT = SITE.parent
@@ -20,6 +23,46 @@ PDF_SHA256 = "f67e44f60d234a3aaba0501c6805ba8df51b75db1fbbda23ce1e40b7ae976764"
 REPOSITORY = "https://github.com/JinJia1995/full-cusp-surface"
 BIB = "Jia-Luo-2026.bib"
 RIS = "Jia-Luo-2026.ris"
+
+# Separate Git history. Only these three assets are included in the site,
+# never in the main paper directory, reader or citation metadata.
+MHD_REVISION = "d0669137db139dda33755186df815c94eb11acf4"
+MHD_FILES = {
+    "paper/MHD_Four_Cusp_Formation.pdf": "408c65a9c62a4388f1bfdf4a45763867c6077fb7b20f5cae2685e8dd1b700975",
+    "docs/animations/MHD_Cusp_to_Shock_zh.mp4": "33b944dfdb315132d5b44d0ae3ac5c8947a97fc26dca84e65647279c0599c551",
+    "docs/animations/MHD_Cusp_to_Shock_zh.png": "c9e7970613c597dadeb9b79c8698097f4a8f86c64938d96c72253548e86000a4",
+}
+
+
+def supplement_asset(path, source):
+    if source is not None:
+        return (source / path).read_bytes()
+    # Normal full clones already contain the supplementary branch. The Pages
+    # runner uses a shallow checkout, so fetch by immutable commit there.
+    if (ROOT / ".git").exists() and shutil.which("git"):
+        obj = subprocess.run(["git", "cat-file", "blob", f"{MHD_REVISION}:{path}"],
+                             cwd=ROOT, capture_output=True)
+        if obj.returncode == 0:
+            return obj.stdout
+    url = f"https://raw.githubusercontent.com/JinJia1995/full-cusp-surface/{MHD_REVISION}/{path}"
+    for attempt in range(3):
+        try:
+            with urlopen(url, timeout=90) as response:
+                return response.read()
+        except (OSError, IncompleteRead):
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+
+
+def copy_supplement(dist, source):
+    folder = dist / "mhd"
+    folder.mkdir()
+    for name, digest in MHD_FILES.items():
+        data = supplement_asset(name, source)
+        if hashlib.sha256(data).hexdigest() != digest:
+            raise ValueError(f"Unexpected MHD asset: {name} (expected revision {MHD_REVISION})")
+        (folder / Path(name).name).write_bytes(data)
 
 # MuPDF stores character outlines in SVG definitions and reuses them by ID.
 # The reader downloads a shared dictionary, then just the visible pages.
@@ -114,12 +157,13 @@ def render_page(page, glyphs, targets):
     return [svg, list(dict.fromkeys(local.values())), links]
 
 
-def build(stage, base, public):
+def build(stage, base, public, mhd_source):
     import pymupdf
 
     dist = stage / "dist"
     shutil.copytree(SITE / "src", stage / "src")
     shutil.copytree(SITE / "assets", dist)
+    copy_supplement(dist, mhd_source)
     shutil.copyfile(ROOT / "CITATION.cff", dist / "CITATION.cff")
     shutil.copyfile(PAPER / BIB, dist / BIB)
     for name in ("Cantor_Cusp_Formation.mp4", "Cantor_First_Contact.png"):
@@ -166,6 +210,7 @@ def main():
     parser.add_argument("--out", type=Path, required=True, help="New output directory")
     parser.add_argument("--base", help="Canonical HTTPS directory, including its path prefix")
     parser.add_argument("--public", action="store_true", help="Generate the indexable GitHub Pages site locally")
+    parser.add_argument("--mhd-source", type=Path, help="Read the pinned MHD assets from an offline checkout")
     args = parser.parse_args()
     if args.out.exists() or args.out.is_symlink():
         parser.error("Choose a new output directory. Existing paths are never overwritten.")
@@ -175,7 +220,7 @@ def main():
             or url.query or url.fragment or re.search(r"[\s\\]", base)):
         parser.error("--base must be an HTTPS directory with no credentials, query or fragment")
     with tempfile.TemporaryDirectory() as temp:
-        dist = build(Path(temp), base, args.public)
+        dist = build(Path(temp), base, args.public, args.mhd_source)
         shutil.copytree(dist, args.out)
     print(f"Built {args.out} ({'indexable' if args.public else 'noindex'}).")
 

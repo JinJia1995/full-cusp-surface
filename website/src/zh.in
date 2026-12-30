@@ -21,13 +21,25 @@
  <h2>振幅坐标与微分对称化</h2>
  <p>沿特征面求导时，需要估计特征面的最高阶导数。直接对几何量的传输方程求导，又会要求对状态多估计一阶导数。本文以状态的一个线性泛函作为振幅，先记录各振幅等值面的位置，再对状态和等值面方程求导。利用混合偏导数可以交换这一事实，把两组微分量放入同一个对称系统中估计。</p>
  <p>为了到达较晚形成的尖点，本文改变时间切片，使指定的横向位置在相应的切片上首先发生奇异性，再证明不同切片给出的解在重叠区域相容。</p>
- <h2>物理应用</h2>
+ <h2 id="applications">物理应用</h2>
  <ul>
   <li><a href="paper.pdf#page=234">可压缩 Euler 方程</a>中的声波，压强形成尖点。</li>
   <li><a href="paper.pdf#page=239">理想磁流体力学（MHD）</a>中的慢磁声波，气体压强形成尖点。</li>
   <li><a href="paper.pdf#page=242">Kerr 介质中的非线性 Maxwell 方程</a>，较慢偏振模的电位移分量形成尖点。</li>
   <li><a href="paper.pdf#page=246">可压缩 neo-Hookean 弹性体</a>中的压缩波，体积比形成尖点。</li>
  </ul>
+ <section class="mhd-entry" id="mhd" aria-labelledby="mhd-link">
+  <div>
+   <div class="eyebrow">进一步的应用</div>
+   <h3 id="mhd-link"><a href="mhd-zh.html">从一族到四族：三维理想磁流体</a></h3>
+   <p>一个压强脉冲能否形成四张尖点曲面？补充论文将本文的压强坐标和对称能量估计用于三维理想磁流体中相互作用的快、慢磁声波。</p>
+   <div class="mhd-links"><a href="mhd-zh.html">阅读四族形成定理 →</a><a href="mhd-zh.html#animation">观看动画</a></div>
+  </div>
+  <a class="mhd-poster" href="mhd-zh.html#animation" aria-label="从特征线到激波：标量模型动画，1 分 11 秒">
+   <img loading="lazy" decoding="async" src="mhd/MHD_Cusp_to_Shock_zh.png" width="1280" height="720" alt="">
+   <span><svg aria-hidden="true"><use href="#play"/></svg>1:11</span>
+  </a>
+ </section>
  <p><a href="./#cantor-figure">康托集动画</a>　<a href="./#abstract">英文摘要</a>　<a href="./#method">证明思路</a>　<a href="./#citation">BibTeX 与引用下载</a>　<a href="./#resources">GitHub 与 Lean 4 形式化</a></p>
  @@access@@
 </main>

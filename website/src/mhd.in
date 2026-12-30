@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="@@lang@@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+@@head@@
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="mhd.css">
+<script defer src="mhd.js"></script>
+</head>
+<body class="mhd">
+@@icons@@
+<a href="#main" class="skip"><en>Skip to content</en><zh>跳到正文</zh></a>
+<header id="top"><div class="wrap masthead">
+ <a class="wordmark" href="@@home@@"><img src="mark.svg" width="42" height="40" alt=""><en>Cusp Formation</en><zh>尖点形成</zh></a>
+ <nav aria-label="<en>On this page</en><zh>页内导航</zh>">
+  <a href="#definitions"><en>Definitions</en><zh>定义</zh></a>
+  <a href="#theorem"><en>Theorem 1.1</en><zh>定理 1.1</zh></a>
+  <a href="#animation"><en>Animation</en><zh>动画</zh></a>
+ </nav>
+ <div class="extras">@@review@@<a id="language" href="@@alternate@@" hreflang="@@other@@" lang="@@other@@"><en>中文</en><zh>English</zh></a></div>
+</div></header>
+
+<main id="main">
+ <section class="wrap wave-intro" aria-labelledby="intro">
+  <div>
+   <a class="return-link" href="@@home@@#applications"><en>← Physical applications in the main paper</en><zh>← 返回主论文的物理应用</zh></a>
+   <div class="eyebrow"><en>Further application</en><zh>进一步的应用</zh><b></b><en>Ideal MHD</en><zh>理想磁流体力学</zh></div>
+   <h1 id="intro"><en>From one family <em>to four</em></en><zh>从一族到<em>四族</em></zh></h1>
+   <p class="wave-title"><en>Formation of four magnetosonic cusp surfaces from one Cauchy datum</en><zh>同一组柯西初值形成四张磁声尖点曲面</zh></p>
+   <p class="wave-lead"><en>The main paper follows a single compressive family. Here one pressure pulse excites fast and slow waves in both directions. Despite their interaction, all four cusp surfaces lie on the boundary of the same classical development.</en><zh>主论文追踪一个特征族的压缩。这里，一个压强脉冲同时激发向左、向右传播的快、慢磁声波。尽管四族波相互作用，四张尖点曲面仍出现在同一个经典发展的边界上。</zh></p>
+   <div class="actions">
+    <a class="btn primary" href="#theorem"><svg aria-hidden="true"><use href="#book"/></svg><en>Read the theorem</en><zh>阅读形成定理</zh></a>
+    <a class="btn" href="#animation"><svg aria-hidden="true"><use href="#play"/></svg><en>Animation</en><zh>观看动画</zh> · 1:11</a>
+   </div>
+  </div>
+  <figure class="wave-plot">
+   <svg class="formula" viewBox="0 0 560 331" role="img" aria-labelledby="plot-title plot-description">
+    <title id="plot-title"><en>Four leading contact positions and times</en><zh>四族接触位置与时刻的主项</zh></title>
+    <desc id="plot-description"><en>In the scaled position and time plane, the right fast wave reaches contact first, then the right slow, left slow and left fast waves. The numbers at the endpoints are the leading times.</en><zh>横轴为缩放位置，纵轴为缩放时间。右快波首先形成尖点，其后依次为右慢波、左慢波和左快波。端点旁的数值是时间主项。</zh></desc>
+    <defs>
+     <linearGradient id="wash" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#2454eb" stop-opacity=".025"/><stop offset="1" stop-color="#2454eb" stop-opacity=".12"/>
+     </linearGradient>
+    </defs>
+    <g class="plot-grid">
+     <path d="M52 56V296M116 56V296M180 56V296M244 56V296M372 56V296M436 56V296M500 56V296"/>
+     <path d="M52 104H510M52 152H510M52 200H510M52 248H510"/>
+    </g>
+    <path d="M70.03 75.39L308 296L479.69 136.84Z" fill="url(#wash)"/>
+    <path class="plot-axis" d="M42 296H521m-7 -4 7 4-7 4M308 296V29m-4 7 4-7 4 7"/>
+    <g class="plot-ticks">
+     <text x="28" y="110">4</text><text x="28" y="158">3</text><text x="28" y="206">2</text><text x="28" y="254">1</text>
+     <text x="52" y="320">−8</text><text x="116" y="320">−6</text><text x="180" y="320">−4</text><text x="244" y="320">−2</text>
+     <text x="308" y="320">0</text><text x="372" y="320">2</text><text x="436" y="320">4</text><text x="500" y="320">6</text>
+    </g>
+    <g class="plot-vars"><text x="541" y="302">εx</text><text x="308" y="18">εt</text></g>
+    <!-- Map (c_i τ_i, τ_i) to (308 + 32 c_i τ_i, 296 − 48 τ_i), §1.5. -->
+    <g class="plot-fast">
+     <path d="M70.03 75.39L308 296L479.69 136.84"/>
+     <circle cx="70.03" cy="75.39" r="6"/><circle cx="479.69" cy="136.84" r="6"/>
+     <text x="70" y="29">1 · <en>Left fast</en><zh>左快波</zh></text><text class="plot-time" x="70" y="53">4.596</text>
+     <text x="480" y="90">7 · <en>Right fast</en><zh>右快波</zh></text><text class="plot-time" x="480" y="114">3.316</text>
+    </g>
+    <g class="plot-slow">
+     <path d="M222.40 88.25L308 296L383.63 112.44"/>
+     <circle cx="222.40" cy="88.25" r="6"/><circle cx="383.63" cy="112.44" r="6"/>
+     <text x="222" y="42">3 · <en>Left slow</en><zh>左慢波</zh></text><text class="plot-time" x="222" y="66">4.328</text>
+     <text x="384" y="66">5 · <en>Right slow</en><zh>右慢波</zh></text><text class="plot-time" x="384" y="90">3.824</text>
+    </g>
+    <circle cx="308" cy="296" r="4.3" fill="currentColor"/>
+   </svg>
+   <figcaption><en>Leading contact locations in the (εx, εt) plane for the pulse below. The numbers give the scaled times.</en><zh>下述脉冲在 (εx, εt) 平面上的四个接触点主项。数字为各族的缩放时间。</zh></figcaption>
+  </figure>
+ </section>
+ <div class="paperbody">
+  <div class="wrap wave-reading">
+   <aside>
+    <nav class="guide" aria-label="<en>Supplementary manuscript</en><zh>补充论文</zh>">
+     <h2><en>Supplement</en><zh>补充论文</zh><span><en>Page</en><zh>页码</zh></span></h2>
+     <a href="mhd/MHD_Four_Cusp_Formation.pdf#page=4"><span><en>Initial data</en><zh>初值</zh></span><span>4</span></a>
+     <a href="mhd/MHD_Four_Cusp_Formation.pdf#page=5"><span><en>Theorem 1.1</en><zh>形成定理 1.1</zh></span><span>5</span></a>
+     <a href="mhd/MHD_Four_Cusp_Formation.pdf#page=6"><span><en>General initial test</en><zh>一般初值判据</zh></span><span>6</span></a>
+     <a href="mhd/MHD_Four_Cusp_Formation.pdf#page=74"><span><en>Physical limits</en><zh>物理极限</zh></span><span>74</span></a>
+     <a href="mhd/MHD_Four_Cusp_Formation.pdf#page=77"><span><en>Lean statements</en><zh>形式化陈述</zh></span><span>77</span></a>
+     <a href="mhd/MHD_Four_Cusp_Formation.pdf" download><span><en>Download manuscript</en><zh>下载补充论文</zh></span><span>PDF ↓</span></a>
+     <a href="@@repo@@/tree/supplement-mhd-four-cusps"><span><en>Supplementary proof</en><zh>补充论文的证明</zh></span><span>Lean 4 ↗</span></a>
+    </nav>
+   </aside>
+   <article class="wave-text">
+    <section id="definitions">
+     <div class="eyebrow">01<b></b><en>Definitions</en><zh>定义</zh></div>
+     <h2><en>One pulse, four families</en><zh>一个脉冲，四个特征族</zh></h2>
+     <en><p>Write <i>z</i> = (<i>x</i>, <i>y</i>) ∈ ℝ × 𝕋², with both transverse periods equal to 2π. The state <i>U</i> = (<i>p</i>, <i>v</i>, <i>B</i>, <i>S</i>) consists of pressure, velocity, magnetic induction and entropy. Take γ = 5/3 and the rest state</p></en>
+     <zh><p>记 <i>z</i> = (<i>x</i>, <i>y</i>) ∈ ℝ × 𝕋²，两个横向周期均为 2π。状态 <i>U</i> = (<i>p</i>, <i>v</i>, <i>B</i>, <i>S</i>) 依次表示压强、速度、磁感应强度和熵。取 γ = 5/3，静止背景态为</p></zh>
+     <div class="formula-row"><span>U<sub>∗</sub> = (1/γ, 0, (1, 1, 0), log(1/γ)).</span></div>
+     <details>
+      <summary><en>The ideal compressible MHD system</en><zh>可压缩理想磁流体方程组</zh></summary>
+      <p><en>Set</en><zh>记</zh> ρ = (p e<sup>−S</sup>)<sup>1/γ</sup>, D<sub>t</sub> = ∂<sub>t</sub> + v · ∇. <en>With magnetic permeability normalized to one,</en><zh>磁导率归一化为 1，则</zh></p>
+      <div class="formula-row stack">
+       <span>D<sub>t</sub>p + γp div v = 0,</span>
+       <span>ρD<sub>t</sub>v + ∇(p + |B|²/2) − (B · ∇)B = 0,</span>
+       <span>D<sub>t</sub>B + B div v − (B · ∇)v = 0,</span>
+       <span>D<sub>t</sub>S = 0,　 div B = 0.</span>
+      </div>
+     </details>
+     <en><p>Let ψ(x) = exp(−1/(1 − x²)) for |x| &lt; 1 and zero elsewhere. Add a pressure pulse and a longitudinal velocity one tenth as large, together with a three-dimensional perturbation ξ:</p></en>
+     <zh><p>在 |x| &lt; 1 时令 ψ(x) = exp(−1/(1 − x²))，其余处取零。加入一个压强脉冲、幅值为其十分之一的纵向速度和三维扰动 ξ：</p></zh>
+     <div class="formula-row stack"><span>U(0,x,y) = U<sub>∗</sub> + εφ(x) + ξ(x,y),</span><span>φ = (ψ, (ψ/10, 0, 0), 0, 0).</span></div>
+     <en><p>At rest the longitudinal magnetosonic speeds are −f, −s, s, f for families 1, 3, 5, 7 respectively, where f = (√5 + 1)/2 and s = (√5 − 1)/2.</p></en>
+     <zh><p>在静止背景态上，第 1、3、5、7 族的纵向磁声速度依次为 −f、−s、s、f，其中 f = (√5 + 1)/2，s = (√5 − 1)/2。</p></zh>
+
+     <h3><en>What is an incoming cusp surface?</en><zh>什么是入射尖点曲面？</zh></h3>
+     <div class="formula-row"><span>Σ<sub>i</sub> = {(T<sub>i</sub>(y), X<sub>i</sub>(y), y) : y ∈ 𝕋²}.</span></div>
+     <en><p>Use signed, scaled pressure as a label <i>a</i>, and write x = Φ(t,a,y), q(t,a,y) = U(t,Φ(t,a,y),y). Both maps remain regular from the incoming side. The spacing J = Φ<sub>a</sub> is positive before contact. At t = T<sub>i</sub>(y) it vanishes at just one label, where</p></en>
+     <zh><p>用带符号的缩放压强作为标号 <i>a</i>，写成 x = Φ(t,a,y)，q(t,a,y) = U(t,Φ(t,a,y),y)。两者从入射侧直到接触时都保持正则。间距 J = Φ<sub>a</sub> 在接触前为正，到 t = T<sub>i</sub>(y) 时只在一个标号处为零。此处</p></zh>
+     <div class="formula-row"><span>Φ = X<sub>i</sub>(y),</span><span>J = J<sub>a</sub> = 0,</span><span>J<sub>t</sub> &lt; 0 &lt; J<sub>aa</sub>.</span></div>
+     <en><p>Here q<sub>a</sub> is nonzero and lies on the <i>i</i>th eigenline in the direction (1, −∇<sub>y</sub>Φ), with t and a held fixed. The label map is cubic at contact.</p></en>
+     <zh><p>此处 q<sub>a</sub> 非零，且属于方向 (1, −∇<sub>y</sub>Φ) 上第 <i>i</i> 族的一维特征子空间。横向求导时固定 t 和 a。此时从标号到位置的映射发生三次退化。</p></zh>
+    </section>
+    <section id="theorem">
+     <div class="eyebrow">02<b></b><en>Supplement · Theorem 1.1</en><zh>补充论文 · 定理 1.1</zh></div>
+     <h2><en>Formation from Cauchy data</en><zh>由柯西初值形成四张尖点曲面</zh></h2>
+     <en><p>For sufficiently small ε &gt; 0, the result holds throughout a ball of three-dimensional perturbations with divergence-free magnetic part. For sufficiently high Sobolev order r, the size condition is</p></en>
+     <zh><p>对充分小的 ε &gt; 0，结论在一个三维扰动开球内同时成立。扰动的磁场部分无散，Sobolev 阶数 r 充分高，且</p></zh>
+     <div class="formula-row"><span>div ξ<sub>B</sub> = 0,</span><span>‖ξ‖<sub>H<sup>r</sup></sub> &lt; ε<sup>P</sup>.</span></div>
+     <en><p>For each such datum, let 𝒟<sub>max</sub> be the greatest classical development in a small state ball Ω = B<sub>η</sub>(U<sub>∗</sub>). The initial slice is a Cauchy surface for the full propagation cone. The solution satisfies the MHD equations and the magnetic constraint throughout its domain.</p></en>
+     <zh><p>对每一组这样的初值，在小状态球 Ω = B<sub>η</sub>(U<sub>∗</sub>) 内取最大经典发展 𝒟<sub>max</sub>。初始切片是完整传播锥意义下的柯西面。解在整个定义域内满足磁流体方程和磁场无散约束。</p></zh>
+
+     <h3><en>One development, four disjoint surfaces</en><zh>同一最大经典发展上的四张不交曲面</zh></h3>
+     <en><p>There is a uniformly spacelike graph Γ = {t = R<sub>ξ</sub>(z)}. Its entire past above the initial slice lies in the domain, and its only missing points are exactly the four incoming cusp surfaces:</p></en>
+     <zh><p>存在一张一致类空图 Γ = {t = R<sub>ξ</sub>(z)}。从初始面到这张图下方的全部点都在解域内。图上缺失的点恰好组成四张入射尖点曲面：</p></zh>
+     <div class="formula-row stack">
+      <span>{0 ≤ t &lt; R<sub>ξ</sub>(z)} ⊆ 𝒟<sub>max</sub>,</span>
+      <span>Γ ∩ ∂𝒟<sub>max</sub> = Γ ∖ 𝒟<sub>max</sub> = ⋃<sub>i ∈ {1,3,5,7}</sub> Σ<sub>i</sub>.</span>
+     </div>
+     <en><p>For i &lt; j and arbitrary transverse positions y and w, the surfaces satisfy</p></en>
+     <zh><p>对 i &lt; j 和任意横向位置 y、w，这些曲面满足</p></zh>
+     <div class="formula-row"><span>2|T<sub>i</sub>(y) − T<sub>j</sub>(w)| &lt; X<sub>j</sub>(w) − X<sub>i</sub>(y).</span></div>
+     <en><p>At each contact the state has a two-sided cube-root trace. Along the incoming curve of minimum spacing the gradient blows up, with a nonzero rank-one coefficient for the full space-time derivative.</p></en>
+     <zh><p>在每个接触点，状态的纵向迹具有双侧立方根渐近展开。沿最小间距的入射曲线，梯度发散，完整时空导数的奇性主项具有非零的秩一系数。</p></zh>
+
+     <h3><en>Which family reaches contact first?</en><zh>哪一族先形成尖点？</zh></h3>
+     <en><p>For the explicit pulse above, every point of one surface forms before any point of the next:</p></en>
+     <zh><p>对上面的显式脉冲，前一张曲面的全部点都早于后一张曲面的任意一点形成：</p></zh>
+     <ol class="wave-order">
+      <li><b>7</b><en>Right fast</en><zh>右快波</zh></li>
+      <li><b>5</b><en>Right slow</en><zh>右慢波</zh></li>
+      <li><b>3</b><en>Left slow</en><zh>左慢波</zh></li>
+      <li><b>1</b><en>Left fast</en><zh>左快波</zh></li>
+     </ol>
+     <div class="formula-row"><span>i → j</span><span>⟺</span><span>max<sub>y</sub> T<sub>i</sub>(y) &lt; min<sub>w</sub> T<sub>j</sub>(w).</span></div>
+
+     <h3><en>The first incomplete time slice</en><zh>第一张不完整的时间切片</zh></h3>
+     <en><p>Let T<sub>∗</sub> = min<sub>i,y</sub> T<sub>i</sub>(y). All spatial points are in the domain for 0 ≤ t &lt; T<sub>∗</sub>. At T<sub>∗</sub>, the missing points are precisely (X<sub>i</sub>(y), y) with T<sub>i</sub>(y) = T<sub>∗</sub>. For this pulse only family 7 contributes. There need not be a unique minimizing transverse position.</p></en>
+     <zh><p>令 T<sub>∗</sub> = min<sub>i,y</sub> T<sub>i</sub>(y)。在 0 ≤ t &lt; T<sub>∗</sub> 时，所有空间点均在解域内。在 T<sub>∗</sub> 时，切片上恰好缺少满足 T<sub>i</sub>(y) = T<sub>∗</sub> 的点 (X<sub>i</sub>(y), y)。对这个脉冲，只有第 7 族达到首次奇异时刻，但取到最小值的横向位置不必唯一。</p></zh>
+
+     <details>
+      <summary><en>Quantifiers, regularity and spacelike bound</en><zh>量词顺序、正则性和类空下界</zh></summary>
+      <en><p>Prescribe a finite order m ≥ 0 and put n = max{16, m}. There exist η₀ &gt; 0 and an integer r₀ ≥ n + 11. For each integer r ≥ r₀ there is a positive integer P. For every 0 &lt; η ≤ η₀ there are A ≥ 1 and ε₀ &gt; 0 such that the conclusions hold simultaneously for all 0 &lt; ε &lt; ε₀ and all perturbations as above. The Sobolev norm counts all ordered spatial derivatives through order r in one period cell. The magnetic constraint is weak; no support restriction is imposed on ξ.</p>
+      <p>In the symmetric form A₀∂<sub>t</sub>U + ∑ A<sub>j</sub>∂<sub>j</sub>U = 0 with A₀ = diag((γp)⁻¹, ρI₃, I₃, 1), the graph satisfies A₀ − ∑ (∂<sub>j</sub>R<sub>ξ</sub>) A<sub>j</sub> ≥ I/128 throughout Ω. The graph, T<sub>i</sub>, X<sub>i</sub>, Φ and q are C<sup>n+1</sup>, with one-sided derivatives on the last face. The terminal labels are C<sup>n</sup>.</p>
+      <p>On and below Γ away from contact, the state lies in the closed ball of radius η/2 about U<sub>∗</sub> and is C¹¹ at positive times. On the full slab through T<sub>∗</sub>, excluding the missing points, the same ball bound holds, with C⁵ regularity at positive times.</p></en>
+      <zh><p>预先给定有限阶数 m ≥ 0，令 n = max{16, m}。存在 η₀ &gt; 0 及整数 r₀ ≥ n + 11。对每个整数 r ≥ r₀，存在正整数 P。对每个 0 &lt; η ≤ η₀，存在 A ≥ 1 和 ε₀ &gt; 0，使得结论对所有 0 &lt; ε &lt; ε₀ 及上述全部扰动同时成立。Sobolev 范数在一个周期单元上计入直到 r 阶的所有有序空间导数。磁场无散按弱导数理解，扰动 ξ 不受支撑限制。</p>
+      <p>把方程写为对称形式 A₀∂<sub>t</sub>U + ∑ A<sub>j</sub>∂<sub>j</sub>U = 0，其中 A₀ = diag((γp)⁻¹, ρI₃, I₃, 1)。对整个 Ω，类空图满足 A₀ − ∑ (∂<sub>j</sub>R<sub>ξ</sub>) A<sub>j</sub> ≥ I/128。类空图、T<sub>i</sub>、X<sub>i</sub>、Φ 和 q 均为 C<sup>n+1</sup>，末面取入射侧单侧导数。终端标号为 C<sup>n</sup>。</p>
+      <p>在 Γ 上及其下方，除接触点外，状态落在以 U<sub>∗</sub> 为中心、半径 η/2 的闭球内，正时间为 C¹¹。直至 T<sub>∗</sub> 的整个时间层去掉缺失点后也有同一状态界，正时间为 C⁵。</p></zh>
+     </details>
+     <details>
+      <summary><en>Formation times and positions in C¹⁰</en><zh>形成时间与位置的 C¹⁰ 估计</zh></summary>
+      <en><p>Write c<sub>i</sub> for the signed wave speed at rest and τ<sub>i</sub> for the reciprocal of the strongest initial compression. For the fixed bump let m₀ = −ψ′(3<sup>−1/4</sup>). Then</p></en>
+      <zh><p>记 c<sub>i</sub> 为带符号的背景波速，τ<sub>i</sub> 为初始最大压缩率的倒数。对固定脉冲令 m₀ = −ψ′(3<sup>−1/4</sup>)，则</p></zh>
+      <div class="formula-row stack">
+       <span>G(ν) = (3ν − 1/(3√5))/2,</span>
+       <span>1/τ<sub>i</sub> = m₀ G(|c<sub>i</sub>|)(1 + c<sub>i</sub>/10) / [2(1 + c<sub>i</sub>²)].</span>
+      </div>
+      <en><p>The plane datum determines the <a href="mhd/MHD_Four_Cusp_Formation.pdf#page=24">coefficients σ<sub>i</sub> and ξ<sub>i</sub></a> in (3.20)–(3.22). The displacement ξ<sub>i</sub> is independent of the perturbation ξ.</p></en>
+      <zh><p>平面初值按<a href="mhd/MHD_Four_Cusp_Formation.pdf#page=24">式 (3.20)–(3.22)</a> 确定系数 σ<sub>i</sub> 和 ξ<sub>i</sub>。位移 ξ<sub>i</sub> 与三维扰动 ξ 无关。</p></zh>
+      <div class="formula-row stack">
+       <span>T<sub>i</sub> = τ<sub>i</sub>/ε + σ<sub>i</sub> + O<sub>C¹⁰</sub>(ε),</span>
+       <span>X<sub>i</sub> = c<sub>i</sub>T<sub>i</sub> + ξ<sub>i</sub> + O<sub>C¹⁰</sub>(ε).</span>
+      </div>
+      <en><p>Bars denote the actual plane solution. For every family,</p></en>
+      <zh><p>上横线表示实际平面解。对每一族均有</p></zh>
+      <div class="formula-row stack">
+       <span>‖T<sub>i</sub> − T̄<sub>i</sub>‖<sub>C¹⁰</sub> + ‖X<sub>i</sub> − X̄<sub>i</sub>‖<sub>C¹⁰</sub> ≤ ε²,</span>
+       <span>−ε<sup>50</sup>/2 ≤ T<sub>i</sub>(y) − T̄<sub>i</sub> ≤ ε<sup>50</sup>.</span>
+      </div>
+      <en><p>The same time bounds hold for T<sub>∗</sub> − T̄<sub>∗</sub>. The C¹⁰ norm sums the suprema of derivative norms through order ten on the periodic lift, using the maximum norm on angular increments.</p></en>
+      <zh><p>T<sub>∗</sub> − T̄<sub>∗</sub> 满足同一时间界。C¹⁰ 范数在周期提升上把零至十阶导数的算子范数上确界相加，角向增量取最大范数。</p></zh>
+     </details>
+     <details>
+      <summary><en>Pressure coordinate, gradient and cube-root trace</en><zh>压强坐标、梯度和立方根迹</zh></summary>
+      <en><p>Fix i and y, and write T = T<sub>i</sub>(y), X = X<sub>i</sub>(y). Let k<sub>i</sub>° be the fixed compression rate 1/τ<sub>i</sub> of the example above, even for other profiles. With g<sub>i</sub>∗ as in the general test below, use ϑ<sub>i</sub> = −k<sub>i</sub>°/g<sub>i</sub>∗ and label a = p/(εϑ<sub>i</sub>) − C<sub>i</sub>, where C<sub>i</sub> is a constant.</p></en>
+      <zh><p>固定 i 和 y，记 T = T<sub>i</sub>(y)，X = X<sub>i</sub>(y)。即使换用其他剖面，k<sub>i</sub>° 也固定为上述例子的压缩率 1/τ<sub>i</sub>。用下方一般判据中的 g<sub>i</sub>∗，令 ϑ<sub>i</sub> = −k<sub>i</sub>°/g<sub>i</sub>∗，取标号 a = p/(εϑ<sub>i</sub>) − C<sub>i</sub>，其中 C<sub>i</sub> 为常数。</p></zh>
+      <div class="formula-row"><span>T − ε<sup>50</sup>/16 &lt; t ≤ T,</span><span>|a| ≤ ε⁸/2.</span></div>
+      <en><p>The terminal label has magnitude at most ε²⁵. At this label set d = −J<sub>t</sub>, β = J<sub>aa</sub>/6 and F = q<sub>a</sub>. Then 0.997 k<sub>i</sub>° ε ≤ d ≤ 1.003 k<sub>i</sub>° ε. At the fixed location X, p<sub>x</sub>/(εϑ<sub>i</sub>) tends to +∞ as t ↑ T.</p>
+      <p>Let x<sub>c</sub>(t,y) be the physical image of the minimum of J on the wider comparison strip. For T̄<sub>i</sub> − ε<sup>50</sup> &lt; t &lt; T and |x − X| ≤ ε⁶/A, put D = ε(T − t) + |x − x<sub>c</sub>|<sup>2/3</sup>. Then</p></en>
+      <zh><p>终端标号的绝对值至多为 ε²⁵。在该标号处令 d = −J<sub>t</sub>，β = J<sub>aa</sub>/6，F = q<sub>a</sub>。于是 0.997 k<sub>i</sub>° ε ≤ d ≤ 1.003 k<sub>i</sub>° ε。在固定位置 X，当 t ↑ T 时，p<sub>x</sub>/(εϑ<sub>i</sub>) 趋于 +∞。</p>
+      <p>令 x<sub>c</sub>(t,y) 为较宽比较带内使 J 最小的标号对应的物理位置。当 T̄<sub>i</sub> − ε<sup>50</sup> &lt; t &lt; T 且 |x − X| ≤ ε⁶/A 时，记 D = ε(T − t) + |x − x<sub>c</sub>|<sup>2/3</sup>，则</p></zh>
+      <div class="formula-row">ε/(A D) ≤ |U<sub>x</sub>| ≤ A ε/D.</div>
+      <en><p>The signed derivative p<sub>x</sub>/(εϑ<sub>i</sub>) is largest at x<sub>c</sub>. Writing U<sub>b</sub> for the contact state, the two-sided trace for |z| ≤ ε⁶/A is</p></en>
+      <zh><p>带符号的导数 p<sub>x</sub>/(εϑ<sub>i</sub>) 在 x<sub>c</sub> 处最大。记接触状态为 U<sub>b</sub>，则 |z| ≤ ε⁶/A 时的双侧迹为</p></zh>
+      <div class="formula-row"><span>U(T−, X + z, y) = U<sub>b</sub> + β<sup>−1/3</sup> F ∛z</span><span>+ O(ε |z|<sup>2/3</sup>).</span></div>
+      <en><p>Along x = x<sub>c</sub>(t,y), the full derivative has the following limit, with the derivatives of Φ evaluated at contact:</p></en>
+      <zh><p>沿 x = x<sub>c</sub>(t,y)，完整时空导数满足以下极限，其中 Φ 的导数在接触点取值：</p></zh>
+      <div class="formula-row"><span>(T − t) D<sub>t,x,y</sub>U →</span><span>(F/d) ⊗ (−Φ<sub>t</sub>, 1, −∇<sub>y</sub>Φ).</span></div>
+      <en><p>If H<sub>p</sub> is the pressure component of the cube-root coefficient, then β = (εϑ<sub>i</sub>/H<sub>p</sub>)³ and (T − t)p<sub>x</sub>(t,x<sub>c</sub>,y) → εϑ<sub>i</sub>/d. See <a href="mhd/MHD_Four_Cusp_Formation.pdf#page=74">equations (6.29)–(6.32)</a>.</p></en>
+      <zh><p>若 H<sub>p</sub> 是立方根系数的压强分量，则 β = (εϑ<sub>i</sub>/H<sub>p</sub>)³，且 (T − t)p<sub>x</sub>(t,x<sub>c</sub>,y) → εϑ<sub>i</sub>/d。见<a href="mhd/MHD_Four_Cusp_Formation.pdf#page=74">式 (6.29)–(6.32)</a>。</p></zh>
+     </details>
+     <details>
+      <summary><en>General initial test and uniformity on compact families</en><zh>一般初值判据与紧参数族的一致性</zh></summary>
+      <en><p>Replace B<sub>∗</sub> by (b, 1, 0) with b &gt; 0 and 1 ≤ b² ≤ 21/20. Allow a smooth, compactly supported plane profile φ in (p, v₁, v₂, B₂), with other entries zero. In this block, use the <a href="mhd/MHD_Four_Cusp_Formation.pdf#page=3">normalized eigenvectors</a> r<sub>i</sub> and their dual rows ℓ<sub>i</sub>∗ at rest. Put c<sub>i</sub> = λ<sub>i</sub>(U<sub>∗</sub>) and g<sub>i</sub>∗ = Dλ<sub>i</sub>(U<sub>∗</sub>)[r<sub>i</sub>].</p></en>
+      <zh><p>把 B<sub>∗</sub> 改为 (b, 1, 0)，其中 b &gt; 0，1 ≤ b² ≤ 21/20。允许光滑紧支撑平面剖面 φ 只在 (p, v₁, v₂, B₂) 上非零。在这个子块上取背景态处的<a href="mhd/MHD_Four_Cusp_Formation.pdf#page=3">归一化特征向量</a> r<sub>i</sub> 与对偶行 ℓ<sub>i</sub>∗。令 c<sub>i</sub> = λ<sub>i</sub>(U<sub>∗</sub>)，g<sub>i</sub>∗ = Dλ<sub>i</sub>(U<sub>∗</sub>)[r<sub>i</sub>]。</p></zh>
+      <div class="formula-row"><span>P<sub>i</sub> = g<sub>i</sub>∗ (ℓ<sub>i</sub>∗ φ)′,</span><span>k<sub>i</sub> = −min P<sub>i</sub>,</span><span>τ<sub>i</sub> = 1/k<sub>i</sub>.</span></div>
+      <en><p>Assume k<sub>i</sub> &gt; 0, each P<sub>i</sub> has a unique global minimizer a<sub>i</sub> with P<sub>i</sub>″(a<sub>i</sub>) &gt; 0, and for i ≠ j,</p></en>
+      <zh><p>假设 k<sub>i</sub> &gt; 0，每个 P<sub>i</sub> 都有唯一的全局极小点 a<sub>i</sub> 且 P<sub>i</sub>″(a<sub>i</sub>) &gt; 0，并且对 i ≠ j 有</p></zh>
+      <div class="formula-row"><span>2|τ<sub>i</sub> − τ<sub>j</sub>| &lt; |c<sub>i</sub>τ<sub>i</sub> − c<sub>j</sub>τ<sub>j</sub>|.</span></div>
+      <en><p>The four surfaces and estimates persist. All minimizing families contribute to the first slice. For fixed data, i precedes j if k<sub>i</sub> &gt; k<sub>j</sub>, or if k<sub>i</sub> = k<sub>j</sub> and σ<sub>i</sub> &lt; σ<sub>j</sub>. Equality of both coefficients does not decide the order.</p>
+      <p>For a continuous compact family of such data, with common bounded support and continuous dependence of every profile derivative, η₀, r₀, P and A can be chosen uniformly. After A, fix any δ &gt; 0. One ε₀ works throughout, guaranteeing i → j if k<sub>i</sub> ≥ k<sub>j</sub> + δ, or if k<sub>i</sub> = k<sub>j</sub> and σ<sub>i</sub> + δ ≤ σ<sub>j</sub>.</p></en>
+      <zh><p>四张曲面和上述估计仍然成立。所有达到最小时刻的族都对首切片有贡献。对固定初值，若 k<sub>i</sub> &gt; k<sub>j</sub>，或 k<sub>i</sub> = k<sub>j</sub> 且 σ<sub>i</sub> &lt; σ<sub>j</sub>，则第 i 族先于第 j 族。两个系数都相等时，这个判据不能确定先后。</p>
+      <p>若这些数据组成连续紧参数族，剖面有公共有界支撑且各阶导数连续依赖参数，便能统一选取 η₀、r₀、P 和 A。在 A 之后任取 δ &gt; 0，可用同一个 ε₀ 保证：若 k<sub>i</sub> ≥ k<sub>j</sub> + δ，或 k<sub>i</sub> = k<sub>j</sub> 且 σ<sub>i</sub> + δ ≤ σ<sub>j</sub>，则 i → j。</p></zh>
+     </details>
+     <a class="inline" href="mhd/MHD_Four_Cusp_Formation.pdf#page=5"><svg aria-hidden="true"><use href="#book"/></svg><en>Read the original statement <span>pp. 5–7</span></en><zh>阅读补充论文原文 <span>第 5–7 页</span></zh></a>
+    </section>
+   </article>
+  </div>
+ </div>
+
+ <section class="wrap wave-film" id="animation" aria-labelledby="film-title">
+  <div class="eyebrow">03<b></b><en>Animation · Scalar model</en><zh>动画 · 标量模型</zh></div>
+  <h2 id="film-title"><en>From characteristics to a shock</en><zh>从特征线到激波</zh></h2>
+  <p><en>This animation illustrates one fast magnetosonic family using a local cubic model. The shock after contact belongs to the scalar model. The four-family theorem concerns cusp formation, not the evolution of MHD shocks.</en><zh>动画用局部三次模型示意单个快磁声族的压缩。接触之后的激波属于这个标量模型，并非完整 MHD 系统的数值模拟。四族形成定理研究的是尖点的形成，不涉及其后的激波演化。</zh></p>
+  <video id="movie" controls playsinline preload="none" width="1920" height="1080" aria-labelledby="film-title" aria-describedby="film-info" poster="mhd/MHD_Cusp_to_Shock_zh.png" src="mhd/MHD_Cusp_to_Shock_zh.mp4">
+   <a href="mhd/MHD_Cusp_to_Shock_zh.mp4"><en>Download the video</en><zh>下载视频</zh></a>
+  </video>
+  <p id="chapter-loading" role="status" hidden><en>Loading the video to jump to this chapter…</en><zh>正在载入视频，以便跳转到所选章节…</zh></p>
+  <div class="wave-chapters" role="group" aria-label="<en>Play a chapter</en><zh>选择章节播放</zh>" hidden>
+   <button type="button" data-start="0"><span>00:00</span><en>Characteristics and the cusp</en><zh>特征线挤压与尖点</zh></button>
+   <button type="button" data-start="32"><span>00:32</span><en>A jump spreads across the wave</en><zh>波形曲面上的跳跃</zh></button>
+   <button type="button" data-start="51"><span>00:51</span><en>Two shocks meet at zero strength</en><zh>两片激波在零强度处相接</zh></button>
+  </div>
+  <div class="wave-download">
+   <span id="film-info"><en>Chinese text · No audio · 1:11 · 1080p</en><zh>中文 · 无声 · 1 分 11 秒 · 1080p</zh></span>
+   <a href="mhd/MHD_Cusp_to_Shock_zh.mp4" download><svg aria-hidden="true"><use href="#download"/></svg><en>Download MP4</en><zh>下载 MP4</zh> · 39 MiB</a>
+  </div>
+ </section>
+</main>
+<footer class="wrap">
+ <a href="@@home@@"><en>← Back to the main paper</en><zh>← 返回主论文</zh></a>
+ <a href="#top"><en>Back to top ↑</en><zh>回到顶部 ↑</zh></a>
+</footer>
+</body>
+</html>

@@ -82,6 +82,36 @@ def head(zh):
    schema.update(identifier=label,sameAs=citation_url)
   tags.append('<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False,indent=1)+'</script>')
  return '\n'.join(tags)
+
+
+def supplement(zh, review):
+    """Build each language from the same equations and chapter markers."""
+    lang, other = ('zh-Hans', 'en') if zh else ('en', 'zh-Hans')
+    name, alternate = ('mhd-zh.html', 'mhd.html') if zh else ('mhd.html', 'mhd-zh.html')
+    title = ('从单族到四族：三维理想磁流体中的尖点形成' if zh else
+             'From one family to four: magnetosonic cusp formation in ideal MHD')
+    description = ('补充应用：一组初值在同一个最大经典发展上形成四张磁声尖点曲面。定义、形成定理与单族标量模型动画。' if zh else
+                   'A supplementary application of the full cusp surface method. Definitions, the four-family MHD theorem and an animation of a scalar model.')
+    tags = ['<title>' + esc(title) + '</title>', link('canonical', base + name),
+            meta('description', description),
+            meta('robots', 'index,follow' if public else 'noindex,nofollow,noarchive,nosnippet,noimageindex')]
+    for code, page in [('en', 'mhd.html'), ('zh-Hans', 'mhd-zh.html'), ('x-default', 'mhd.html')]:
+        tags.append(f'<link rel="alternate" hreflang="{code}" href="{esc(base + page)}">')
+    if public:
+        for key, value in [('type', 'article'), ('title', title), ('url', base + name),
+                           ('description', description), ('locale', 'zh_CN' if zh else 'en_US'),
+                           ('image', base + 'mhd/MHD_Cusp_to_Shock_zh.png')]:
+            tags.append(meta('og:' + key, value, 'property'))
+    parts = dict(lang=lang, other=other, alternate=alternate, home='zh.html' if zh else './',
+                 head='\n'.join(tags), icons=(s/'icons.html').read_text(), review=review, repo=repo)
+    src = (s/'mhd.in').read_text()
+    selected = 'zh' if zh else 'en'
+    src = re.sub(r'<(en|zh)>(.*?)</\1>', lambda m: m[2] if m[1] == selected else '', src, flags=re.S)
+    src = re.sub(r'@@([a-z]+)@@', lambda m: parts[m[1]], src)
+    if '@@' in src or re.search(r'</?(?:en|zh)>', src):
+        raise ValueError(f'Unresolved template field in {name}')
+    (out/name).write_text(src)
+
 guide=[('Previous work',3),('Characteristic geometry',10),('Amplitude coordinates',20),('Theorem 1.1',23),('Differential symmetrization',72),('Highest order energy',135),('Lower order energy',155),('Closing the estimates',174),('Changing time slices',194),('The common solution',205),('Incoming profile',212),('Maximal development',218),('Physical applications',229),('References',254)]
 glinks=''.join(f'<a href="paper.pdf#page={p}" data-page="{p}" class="'+('strong' if p==23 else '')+f'"><span>{n}</span><span>{p}</span></a>' for n,p in guide)
 apps=[('Full compressible Euler equations','Acoustic','Pressure',234),('Ideal magnetohydrodynamics (MHD)','Slow magnetosonic','Gas pressure',239),('Nonlinear Maxwell equations in a Kerr dielectric','Slower polarization','Electric displacement <b><i>D</i></b><sub>2</sub>',242),('Nonlinear elasticity in a compressible neo-Hookean solid','Compressional','Volume ratio det <i>F</i>',246)]
@@ -100,10 +130,11 @@ for zh in [False,True]:
  src=re.sub('@@([a-z]+)@@',lambda m:parts[m[1]],src)
  assert '@@' not in src
  (out/(name+'.html')).write_text(src)
+ supplement(zh, review)
 (out/'Jia-Luo-2026.ris').write_bytes(('\r\n'.join(['TY  - UNPB','AU  - Jia, Jin','AU  - Luo, Tao','TI  - '+title,'PY  - '+year,'N1  - '+label,'UR  - '+citation_url,'LA  - English','ER  - ',''])).encode())
 sm=out/'sitemap.xml'
 if public:
- sm.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc(base+p)+'</loc></url>' for p in ['','zh.html','paper.pdf'])+'</urlset>\n')
+ sm.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc(base+p)+'</loc></url>' for p in ['','zh.html','paper.pdf','mhd.html','mhd-zh.html'])+'</urlset>\n')
  (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
 else:
  sm.unlink(missing_ok=True)
